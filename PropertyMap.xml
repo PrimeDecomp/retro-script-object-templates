@@ -38,6 +38,10 @@
             <Value Name="AimUpControl"/>
         </Element>
         <Element>
+            <Key ID="0x36D778" Type="asset" NonCRC32="True"/>
+            <Value Name="Unk GUID 1"/>
+        </Element>
+        <Element>
             <Key ID="0x3E7991" Type="asset"/>
             <Value Name="GuiPointerExitSound"/>
         </Element>
@@ -131,7 +135,7 @@
         </Element>
         <Element>
             <Key ID="0xC3F023" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="SwoopDistancePastTarget"/>
         </Element>
         <Element>
             <Key ID="0xC95A55" Type="spline"/>
@@ -559,7 +563,7 @@
         </Element>
         <Element>
             <Key ID="0x345FA17" Type="asset"/>
-            <Value Name="SWHC"/>
+            <Value Name="BoostBallJaggyTrailSwoosh"/>
         </Element>
         <Element>
             <Key ID="0x34F377B" Type="enum"/>
@@ -591,7 +595,11 @@
         </Element>
         <Element>
             <Key ID="0x35F1FD2" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="NormalGridMaxY"/>
+        </Element>
+        <Element>
+            <Key ID="0x364A97A" Type="asset" NonCRC32="True"/>
+            <Value Name="Unk GUID 5"/>
         </Element>
         <Element>
             <Key ID="0x364F0B8" Type="bool"/>
@@ -603,7 +611,7 @@
         </Element>
         <Element>
             <Key ID="0x3698C10" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="JumpToBottomLevelChance"/>
         </Element>
         <Element>
             <Key ID="0x36DC8DD" Type="float"/>
@@ -670,6 +678,10 @@
             <Value Name="Model01"/>
         </Element>
         <Element>
+            <Key ID="0x3BF493E" Type="bool" NonCRC32="True"/>
+            <Value Name="SkipSendActive"/>
+        </Element>
+        <Element>
             <Key ID="0x3C120FC" Type="float"/>
             <Value Name="BumpIntoWallSpeed"/>
         </Element>
@@ -691,7 +703,7 @@
         </Element>
         <Element>
             <Key ID="0x3E33C95" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="HunkerDownTimeMax"/>
         </Element>
         <Element>
             <Key ID="0x3E7B2B4" Type="float"/>
@@ -706,12 +718,16 @@
             <Value Name="Animation06"/>
         </Element>
         <Element>
+            <Key ID="0x3FA3EA7" Type="bool" NonCRC32="True"/>
+            <Value Name="UpwardElevator"/>
+        </Element>
+        <Element>
             <Key ID="0x3FB2DD4" Type="float"/>
             <Value Name="SpitDamage"/>
         </Element>
         <Element>
             <Key ID="0x3FDBE4A" Type="bool"/>
-            <Value Name="Unknown"/>
+            <Value Name="NoDodging"/>
         </Element>
         <Element>
             <Key ID="0x4058043" Type="Color"/>
@@ -799,7 +815,7 @@
         </Element>
         <Element>
             <Key ID="0x4721A06" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="Stage3MissileHatchOpenScale"/>
         </Element>
         <Element>
             <Key ID="0x479C95B" Type="float"/>
@@ -898,6 +914,10 @@
             <Value Name="Left"/>
         </Element>
         <Element>
+            <Key ID="0x50751FB" Type="bool" NonCRC32="True"/>
+            <Value Name="Unk Bool 5"/>
+        </Element>
+        <Element>
             <Key ID="0x50881A9" Type="bool"/>
             <Value Name="NoOcclusionTest"/>
         </Element>
@@ -911,7 +931,7 @@
         </Element>
         <Element>
             <Key ID="0x50CB86E" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="ShardstormRangeMin"/>
         </Element>
         <Element>
             <Key ID="0x5117E35" Type="asset"/>
@@ -920,6 +940,10 @@
         <Element>
             <Key ID="0x524BC7E" Type="Vector"/>
             <Value Name="FuseAttachedOffset"/>
+        </Element>
+        <Element>
+            <Key ID="0x5264039" Type="bool" NonCRC32="True"/>
+            <Value Name="Unk Bool"/>
         </Element>
         <Element>
             <Key ID="0x5291EF7" Type="spline"/>
@@ -1004,6 +1028,10 @@
         <Element>
             <Key ID="0x58D2DDB" Type="enum"/>
             <Value Name="Achievement"/>
+        </Element>
+        <Element>
+            <Key ID="0x590502C" Type="bool" NonCRC32="True"/>
+            <Value Name="IgnoreMessages"/>
         </Element>
         <Element>
             <Key ID="0x598B045" Type="float"/>
@@ -1099,7 +1127,7 @@
         </Element>
         <Element>
             <Key ID="0x5F4D5D7" Type="int"/>
-            <Value Name="Unknown"/>
+            <Value Name="BerserkAttackCoverPointInterval"/>
         </Element>
         <Element>
             <Key ID="0x5FC6001" Type="float"/>
@@ -1171,7 +1199,7 @@
         </Element>
         <Element>
             <Key ID="0x699FB0A" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="BaseScoreSpitAttack"/>
         </Element>
         <Element>
             <Key ID="0x6A2BBB8" Type="float"/>
@@ -1243,7 +1271,7 @@
         </Element>
         <Element>
             <Key ID="0x7184C29" Type="DamageInfo"/>
-            <Value Name="DamageInfo"/>
+            <Value Name="BerserkAttackBoostBallDamage"/>
         </Element>
         <Element>
             <Key ID="0x71D8999" Type="bool"/>
@@ -1435,7 +1463,7 @@
         </Element>
         <Element>
             <Key ID="0x8358A6A" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="JumpShotForwardRange"/>
         </Element>
         <Element>
             <Key ID="0x83B1CC8" Type="Color"/>
@@ -1471,7 +1499,7 @@
         </Element>
         <Element>
             <Key ID="0x8730E2C" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="MaxNextPulseTimeLowHealth"/>
         </Element>
         <Element>
             <Key ID="0x8772297" Type="float"/>
@@ -1646,6 +1674,10 @@
             <Value Name="ExplodeSound"/>
         </Element>
         <Element>
+            <Key ID="0x98A90BF" Type="int" NonCRC32="True"/>
+            <Value Name="OutputS"/>
+        </Element>
+        <Element>
             <Key ID="0x98ECAB6" Type="enum"/>
             <Value Name="SetInhabitantFacingOnLaunch"/>
         </Element>
@@ -1679,7 +1711,7 @@
         </Element>
         <Element>
             <Key ID="0x9C6CA10" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="UnderwaterFogGravSuitFactor"/>
         </Element>
         <Element>
             <Key ID="0x9C8DB87" Type="asset"/>
@@ -1815,11 +1847,11 @@
         </Element>
         <Element>
             <Key ID="0xA9689E2" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="ChanceToFireSweepShot"/>
         </Element>
         <Element>
             <Key ID="0xA9D701D" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="HudDamageLightAngleAttenuationLinear"/>
         </Element>
         <Element>
             <Key ID="0xA9DBF91" Type="PlatformMotionProperties"/>
@@ -1867,7 +1899,7 @@
         </Element>
         <Element>
             <Key ID="0xAF428B4" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="MovementSpeedOnReset"/>
         </Element>
         <Element>
             <Key ID="0xAF707DF" Type="asset"/>
@@ -2111,7 +2143,7 @@
         </Element>
         <Element>
             <Key ID="0xC7A95FF" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="MaxChaseTimeToTaunt"/>
         </Element>
         <Element>
             <Key ID="0xC7B243D" Type="MetroidPhazeoidStruct"/>
@@ -2180,6 +2212,10 @@
         <Element>
             <Key ID="0xCE679BB" Type="EyePodHypermodeData"/>
             <Value Name="HardHypermodeData"/>
+        </Element>
+        <Element>
+            <Key ID="0xCE7EDAB" Type="int" NonCRC32="True"/>
+            <Value Name="FeedbackS"/>
         </Element>
         <Element>
             <Key ID="0xCEBB5C6" Type="float"/>
@@ -2811,7 +2847,7 @@
         </Element>
         <Element>
             <Key ID="0x108E8ED8" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="CantReachPlayerDistance"/>
         </Element>
         <Element>
             <Key ID="0x10922293" Type="asset"/>
@@ -2827,7 +2863,7 @@
         </Element>
         <Element>
             <Key ID="0x10B171AC" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="MinHealthPercentThisStage"/>
         </Element>
         <Element>
             <Key ID="0x10BBDFD1" Type="float"/>
@@ -2912,6 +2948,10 @@
         <Element>
             <Key ID="0x1101E91B" Type="int"/>
             <Value Name="DockNumber"/>
+        </Element>
+        <Element>
+            <Key ID="0x110889D1" Type="float" NonCRC32="True"/>
+            <Value Name="R"/>
         </Element>
         <Element>
             <Key ID="0x1109AD02" Type="float"/>
@@ -3036,6 +3076,10 @@
         <Element>
             <Key ID="0x11C36D8E" Type="DamageInfo"/>
             <Value Name="ExitGrappleDamage"/>
+        </Element>
+        <Element>
+            <Key ID="0x11C5B66F" Type="bool" NonCRC32="True"/>
+            <Value Name="RevStd"/>
         </Element>
         <Element>
             <Key ID="0x11C70370" Type="ForestBossDynamicsData"/>
@@ -3326,6 +3370,10 @@
             <Value Name="XRaySeekerMinRadiusViewport"/>
         </Element>
         <Element>
+            <Key ID="0x1382CA50" Type="bool" NonCRC32="True"/>
+            <Value Name="Unknown 3"/>
+        </Element>
+        <Element>
             <Key ID="0x13834D6F" Type="enum"/>
             <Value Name="Message"/>
         </Element>
@@ -3471,7 +3519,7 @@
         </Element>
         <Element>
             <Key ID="0x1431157A" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="DownAdditiveIntoTime"/>
         </Element>
         <Element>
             <Key ID="0x14322138" Type="DynamicLightMotionSpline"/>
@@ -3512,6 +3560,10 @@
         <Element>
             <Key ID="0x14558146" Type="Color"/>
             <Value Name="DarkAmmoMeterSelectedFillColor"/>
+        </Element>
+        <Element>
+            <Key ID="0x14565AC4" Type="int" NonCRC32="True"/>
+            <Value Name="FilterGroup"/>
         </Element>
         <Element>
             <Key ID="0x145DEBEA" Type="asset"/>
@@ -3556,6 +3608,10 @@
         <Element>
             <Key ID="0x149D7339" Type="float"/>
             <Value Name="CameraBobPeriod"/>
+        </Element>
+        <Element>
+            <Key ID="0x149E3CF2" Type="LightingMP1" NonCRC32="True"/>
+            <Value Name="Lighting"/>
         </Element>
         <Element>
             <Key ID="0x14A4DDCA" Type="Color"/>
@@ -3990,6 +4046,10 @@
             <Value Name="PirateDroneData"/>
         </Element>
         <Element>
+            <Key ID="0x16EAC442" Type="float" NonCRC32="True"/>
+            <Value Name="RevHiTime"/>
+        </Element>
+        <Element>
             <Key ID="0x17083924" Type="asset"/>
             <Value Name="SweepBeamSwooshFx"/>
         </Element>
@@ -4299,7 +4359,7 @@
         </Element>
         <Element>
             <Key ID="0x18C4D552" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="TimeBetweenSwoops"/>
         </Element>
         <Element>
             <Key ID="0x18C7396A" Type="bool"/>
@@ -4418,6 +4478,14 @@
             <Value Name="ApplyBoostAfterStun"/>
         </Element>
         <Element>
+            <Key ID="0x197BA273" Type="int" NonCRC32="True"/>
+            <Value Name="DelayL"/>
+        </Element>
+        <Element>
+            <Key ID="0x197C1A75" Type="float" NonCRC32="True"/>
+            <Value Name="RevHiDamping"/>
+        </Element>
+        <Element>
             <Key ID="0x19849710" Type="float"/>
             <Value Name="StunnedFlinchSoundDamageThreshold"/>
         </Element>
@@ -4467,7 +4535,7 @@
         </Element>
         <Element>
             <Key ID="0x19A8BACD" Type="asset"/>
-            <Value Name="Unknown"/>
+            <Value Name="Sound_Disperse"/>
         </Element>
         <Element>
             <Key ID="0x19A91B3B" Type="bool"/>
@@ -4504,6 +4572,10 @@
         <Element>
             <Key ID="0x19D7AE87" Type="float"/>
             <Value Name="SalvoInterval"/>
+        </Element>
+        <Element>
+            <Key ID="0x19D911B1" Type="AnimSetMP1" NonCRC32="True"/>
+            <Value Name="AnimationParameters"/>
         </Element>
         <Element>
             <Key ID="0x19E9738B" Type="Color"/>
@@ -4574,6 +4646,10 @@
             <Value Name="AllowGrabDetach"/>
         </Element>
         <Element>
+            <Key ID="0x1A38A901" Type="float" NonCRC32="True"/>
+            <Value Name="Amount"/>
+        </Element>
+        <Element>
             <Key ID="0x1A422994" Type="asset"/>
             <Value Name="ShakeSound"/>
         </Element>
@@ -4614,8 +4690,16 @@
             <Value Name="MaxGrappleAttackDist"/>
         </Element>
         <Element>
+            <Key ID="0x1A73E2B4" Type="asset" NonCRC32="True"/>
+            <Value Name="Scan File"/>
+        </Element>
+        <Element>
             <Key ID="0x1A758434" Type="float"/>
             <Value Name="GravityDampenFactor"/>
+        </Element>
+        <Element>
+            <Key ID="0x1A759FFD" Type="float" NonCRC32="True"/>
+            <Value Name="Unk Float 3"/>
         </Element>
         <Element>
             <Key ID="0x1A75C2D0" Type="float"/>
@@ -4647,7 +4731,7 @@
         </Element>
         <Element>
             <Key ID="0x1A8DBEA7" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="GrappleTotalTimeToComplete"/>
         </Element>
         <Element>
             <Key ID="0x1A8DC454" Type="float"/>
@@ -4779,7 +4863,7 @@
         </Element>
         <Element>
             <Key ID="0x1AEB498D" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="ArmorHPInStage1"/>
         </Element>
         <Element>
             <Key ID="0x1AEC3E02" Type="characteranimation"/>
@@ -4822,8 +4906,8 @@
             <Value Name="AnimationFSM"/>
         </Element>
         <Element>
-            <Key ID="0x1B23374B" Type="UnknownStruct266"/>
-            <Value Name="Unknown"/>
+            <Key ID="0x1B23374B" Type="SpinnerNegativeImpulseData"/>
+            <Value Name="NegativeImpulse"/>
         </Element>
         <Element>
             <Key ID="0x1B248C33" Type="asset"/>
@@ -4906,12 +4990,20 @@
             <Value Name="AttackDelay"/>
         </Element>
         <Element>
+            <Key ID="0x1B68A003" Type="bool" NonCRC32="True"/>
+            <Value Name="ShowTextInsteadOfCutscene"/>
+        </Element>
+        <Element>
             <Key ID="0x1B7540C8" Type="asset"/>
             <Value Name="Sound_GrenadeFlight"/>
         </Element>
         <Element>
             <Key ID="0x1B80811C" Type="ChickenFlyerStompAttackData"/>
             <Value Name="Bomb"/>
+        </Element>
+        <Element>
+            <Key ID="0x1B87B249" Type="bool" NonCRC32="True"/>
+            <Value Name="DefaultActive"/>
         </Element>
         <Element>
             <Key ID="0x1B9046D6" Type="float"/>
@@ -5231,7 +5323,7 @@
         </Element>
         <Element>
             <Key ID="0x1D510C6C" Type="asset"/>
-            <Value Name="WPSC"/>
+            <Value Name="ChaffMissile"/>
         </Element>
         <Element>
             <Key ID="0x1D52588D" Type="WeaponVulnerability"/>
@@ -5392,6 +5484,10 @@
         <Element>
             <Key ID="0x1E1D08F4" Type="bool"/>
             <Value Name="RiderMustBeAboveMount"/>
+        </Element>
+        <Element>
+            <Key ID="0x1E1F3DFD" Type="choice" NonCRC32="True"/>
+            <Value Name="Memo Type"/>
         </Element>
         <Element>
             <Key ID="0x1E2C8483" Type="GhostBehave"/>
@@ -5950,6 +6046,10 @@
             <Value Name="SamusGunModel"/>
         </Element>
         <Element>
+            <Key ID="0x216EF6FD" Type="float" NonCRC32="True"/>
+            <Value Name="FadeInDuration"/>
+        </Element>
+        <Element>
             <Key ID="0x2171C5ED" Type="float"/>
             <Value Name="FadeOutDelta"/>
         </Element>
@@ -6071,7 +6171,7 @@
         </Element>
         <Element>
             <Key ID="0x221A902D" Type="asset"/>
-            <Value Name="StartsPreventEffect"/>
+            <Value Name="NormalDeathEffect"/>
         </Element>
         <Element>
             <Key ID="0x221C7EC1" Type="float"/>
@@ -6247,7 +6347,7 @@
         </Element>
         <Element>
             <Key ID="0x23057384" Type="bool"/>
-            <Value Name="Unknown"/>
+            <Value Name="SwoopFromProximity"/>
         </Element>
         <Element>
             <Key ID="0x2307A992" Type="float"/>
@@ -6555,7 +6655,7 @@
         </Element>
         <Element>
             <Key ID="0x24A4FC9E" Type="asset"/>
-            <Value Name="ELSC"/>
+            <Value Name="BiostaticImpactVisorEffect"/>
         </Element>
         <Element>
             <Key ID="0x24A80F03" Type="string"/>
@@ -6571,7 +6671,7 @@
         </Element>
         <Element>
             <Key ID="0x24B933D3" Type="DamageInfo"/>
-            <Value Name="DamageInfo"/>
+            <Value Name="MaulDamage"/>
         </Element>
         <Element>
             <Key ID="0x24BBD5E4" Type="float"/>
@@ -6631,7 +6731,7 @@
         </Element>
         <Element>
             <Key ID="0x24F779CA" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="ApproachPlayerThroughAIChance"/>
         </Element>
         <Element>
             <Key ID="0x24FDEEA1" Type="Vector"/>
@@ -6727,7 +6827,7 @@
         </Element>
         <Element>
             <Key ID="0x258B5A9F" Type="int"/>
-            <Value Name="Unknown"/>
+            <Value Name="NumSpinPointsMin"/>
         </Element>
         <Element>
             <Key ID="0x258C3E1B" Type="sound"/>
@@ -6890,6 +6990,10 @@
             <Value Name="MinSpawnDelay"/>
         </Element>
         <Element>
+            <Key ID="0x2649E551" Type="float" NonCRC32="True"/>
+            <Value Name="x"/>
+        </Element>
+        <Element>
             <Key ID="0x2658958D" Type="float"/>
             <Value Name="RewardSpeed"/>
         </Element>
@@ -6955,7 +7059,7 @@
         </Element>
         <Element>
             <Key ID="0x26978C4B" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="CommandOrbitLockScale"/>
         </Element>
         <Element>
             <Key ID="0x2697E437" Type="asset"/>
@@ -7282,6 +7386,10 @@
             <Value Name="ShieldInfo"/>
         </Element>
         <Element>
+            <Key ID="0x28842B62" Type="bool" NonCRC32="True"/>
+            <Value Name="RevHi"/>
+        </Element>
+        <Element>
             <Key ID="0x28944183" Type="float"/>
             <Value Name="EnergyBoltAttackVariance"/>
         </Element>
@@ -7570,6 +7678,10 @@
             <Value Name="AnimationTime"/>
         </Element>
         <Element>
+            <Key ID="0x2A5349E9" Type="float" NonCRC32="True"/>
+            <Value Name="B"/>
+        </Element>
+        <Element>
             <Key ID="0x2A5449BA" Type="float"/>
             <Value Name="Unknown"/>
         </Element>
@@ -7627,7 +7739,7 @@
         </Element>
         <Element>
             <Key ID="0x2AACEC2F" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="BaseScoreBombFountain"/>
         </Element>
         <Element>
             <Key ID="0x2AAE6322" Type="int"/>
@@ -7743,7 +7855,7 @@
         </Element>
         <Element>
             <Key ID="0x2B3109A6" Type="bool"/>
-            <Value Name="Unknown"/>
+            <Value Name="StartHeeling"/>
         </Element>
         <Element>
             <Key ID="0x2B31C882" Type="asset"/>
@@ -7907,7 +8019,7 @@
         </Element>
         <Element>
             <Key ID="0x2BEF7961" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="FreeLookBarMaxOpenDistance"/>
         </Element>
         <Element>
             <Key ID="0x2BEFC1BF" Type="animation"/>
@@ -8147,7 +8259,7 @@
         </Element>
         <Element>
             <Key ID="0x2D5BFAE8" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="DownAdditiveOutOfTime"/>
         </Element>
         <Element>
             <Key ID="0x2D60ACFF" Type="int"/>
@@ -8156,6 +8268,10 @@
         <Element>
             <Key ID="0x2D63B0F7" Type="SwitchBehaviorData"/>
             <Value Name="SwitchBehavior"/>
+        </Element>
+        <Element>
+            <Key ID="0x2D644844" Type="VectorMP1" NonCRC32="True"/>
+            <Value Name="Scan/Collision Offset"/>
         </Element>
         <Element>
             <Key ID="0x2D64493A" Type="float"/>
@@ -8251,7 +8367,7 @@
         </Element>
         <Element>
             <Key ID="0x2DCA199D" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="PauseBeforeFiring"/>
         </Element>
         <Element>
             <Key ID="0x2DD09193" Type="Vector"/>
@@ -8407,7 +8523,7 @@
         </Element>
         <Element>
             <Key ID="0x2E95D9AD" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="HealthReplenishThreshold5"/>
         </Element>
         <Element>
             <Key ID="0x2E9827AD" Type="PlayerAlternateSkin"/>
@@ -8739,7 +8855,7 @@
         </Element>
         <Element>
             <Key ID="0x3063BBF1" Type="DamageInfo"/>
-            <Value Name="DamageInfo"/>
+            <Value Name="ShardstormDamage"/>
         </Element>
         <Element>
             <Key ID="0x306A19B8" Type="bool"/>
@@ -9099,7 +9215,7 @@
         </Element>
         <Element>
             <Key ID="0x326905F2" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="CommandOrbitLockAnimTime"/>
         </Element>
         <Element>
             <Key ID="0x32698BD6" Type="string"/>
@@ -9307,7 +9423,7 @@
         </Element>
         <Element>
             <Key ID="0x3390E915" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="HealthReplenishThreshold2"/>
         </Element>
         <Element>
             <Key ID="0x33924AFB" Type="Color"/>
@@ -9502,8 +9618,12 @@
             <Value Name="DodgeTimeVariance"/>
         </Element>
         <Element>
+            <Key ID="0x34BB0292" Type="int" NonCRC32="True"/>
+            <Value Name="ControlCommandOption"/>
+        </Element>
+        <Element>
             <Key ID="0x34BBC7A5" Type="bool"/>
-            <Value Name="Unknown"/>
+            <Value Name="HunkerDown"/>
         </Element>
         <Element>
             <Key ID="0x34BC736B" Type="float"/>
@@ -9607,7 +9727,7 @@
         </Element>
         <Element>
             <Key ID="0x354D1781" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="AngryGridMinY"/>
         </Element>
         <Element>
             <Key ID="0x35521A04" Type="TextGradientColors"/>
@@ -9684,6 +9804,10 @@
         <Element>
             <Key ID="0x35C8D201" Type="float"/>
             <Value Name="Unknown"/>
+        </Element>
+        <Element>
+            <Key ID="0x35C8FDD3" Type="float" NonCRC32="True"/>
+            <Value Name="MaxRandDelay"/>
         </Element>
         <Element>
             <Key ID="0x35D40B67" Type="float"/>
@@ -9832,6 +9956,10 @@
         <Element>
             <Key ID="0x36A4312B" Type="asset"/>
             <Value Name="ConfirmCopy"/>
+        </Element>
+        <Element>
+            <Key ID="0x36A5A738" Type="float" NonCRC32="True"/>
+            <Value Name="Unk Float 1"/>
         </Element>
         <Element>
             <Key ID="0x36AD9D19" Type="float"/>
@@ -10002,6 +10130,10 @@
             <Value Name="Unknown"/>
         </Element>
         <Element>
+            <Key ID="0x378A7DDD" Type="bool" NonCRC32="True"/>
+            <Value Name="CloseOnOpened"/>
+        </Element>
+        <Element>
             <Key ID="0x378E02B2" Type="PlayerInventoryHyperMode"/>
             <Value Name="HyperMode"/>
         </Element>
@@ -10147,7 +10279,7 @@
         </Element>
         <Element>
             <Key ID="0x3863160B" Type="asset"/>
-            <Value Name="TXTR"/>
+            <Value Name="DarkVisorBlownOutTexture"/>
         </Element>
         <Element>
             <Key ID="0x386431AC" Type="sound"/>
@@ -10411,7 +10543,7 @@
         </Element>
         <Element>
             <Key ID="0x39A6DEC3" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="PathMeshEdgeAvoidanceDistance"/>
         </Element>
         <Element>
             <Key ID="0x39AB62FB" Type="float"/>
@@ -10547,7 +10679,7 @@
         </Element>
         <Element>
             <Key ID="0x3A6D3A64" Type="asset"/>
-            <Value Name="PART"/>
+            <Value Name="PillarGroundSlamEffect"/>
         </Element>
         <Element>
             <Key ID="0x3A7F59F7" Type="bool"/>
@@ -10564,6 +10696,10 @@
         <Element>
             <Key ID="0x3A9808CF" Type="asset"/>
             <Value Name="AdditiveStateMachine"/>
+        </Element>
+        <Element>
+            <Key ID="0x3AA04F0F" Type="int" NonCRC32="True"/>
+            <Value Name="OutputR"/>
         </Element>
         <Element>
             <Key ID="0x3AA64111" Type="bool"/>
@@ -10631,7 +10767,7 @@
         </Element>
         <Element>
             <Key ID="0x3AEE01E4" Type="int"/>
-            <Value Name="Unknown"/>
+            <Value Name="BerserkAttackProjectileCount"/>
         </Element>
         <Element>
             <Key ID="0x3AEE673F" Type="Color"/>
@@ -10847,7 +10983,7 @@
         </Element>
         <Element>
             <Key ID="0x3C2D681E" Type="asset"/>
-            <Value Name="PART"/>
+            <Value Name="EnterHostMoldEffect"/>
         </Element>
         <Element>
             <Key ID="0x3C327181" Type="float"/>
@@ -10887,7 +11023,7 @@
         </Element>
         <Element>
             <Key ID="0x3C5C5405" Type="float"/>
-            <Value Name="SomethingFar"/>
+            <Value Name="SongOfShazzarAttractAmountFar"/>
         </Element>
         <Element>
             <Key ID="0x3C5D53A4" Type="float"/>
@@ -11142,6 +11278,10 @@
             <Value Name="Inglet"/>
         </Element>
         <Element>
+            <Key ID="0x3DA92C15" Type="int" NonCRC32="True"/>
+            <Value Name="FeedbackL"/>
+        </Element>
+        <Element>
             <Key ID="0x3DAD897B" Type="float"/>
             <Value Name="EnergyAttractionForce"/>
         </Element>
@@ -11259,7 +11399,11 @@
         </Element>
         <Element>
             <Key ID="0x3E370622" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="TriggerAttackHP"/>
+        </Element>
+        <Element>
+            <Key ID="0x3E3E269F" Type="float" NonCRC32="True"/>
+            <Value Name="RevStdMix"/>
         </Element>
         <Element>
             <Key ID="0x3E486DC0" Type="int"/>
@@ -11344,6 +11488,10 @@
         <Element>
             <Key ID="0x3E9F0188" Type="float"/>
             <Value Name="MeltSpeedMax"/>
+        </Element>
+        <Element>
+            <Key ID="0x3E9F5EFF" Type="float" NonCRC32="True"/>
+            <Value Name="Spawn Delay"/>
         </Element>
         <Element>
             <Key ID="0x3EA2BED8" Type="string"/>
@@ -11498,6 +11646,10 @@
             <Value Name="AimAtOrbitPoint"/>
         </Element>
         <Element>
+            <Key ID="0x3FB658D6" Type="bool" NonCRC32="True"/>
+            <Value Name="AutoReset"/>
+        </Element>
+        <Element>
             <Key ID="0x3FBA0B69" Type="TrainTrackManagerSequenceInstData"/>
             <Value Name="W"/>
         </Element>
@@ -11543,7 +11695,7 @@
         </Element>
         <Element>
             <Key ID="0x3FF87A8C" Type="bool"/>
-            <Value Name="Unknown"/>
+            <Value Name="BodyGlowsDuringThisStage"/>
         </Element>
         <Element>
             <Key ID="0x3FFCD8AE" Type="float"/>
@@ -11747,7 +11899,7 @@
         </Element>
         <Element>
             <Key ID="0x411A705E" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="HudDamageLightAngleAttenuationConstant"/>
         </Element>
         <Element>
             <Key ID="0x411D0552" Type="enum"/>
@@ -11759,7 +11911,7 @@
         </Element>
         <Element>
             <Key ID="0x411F8004" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="TimePhasedOutMax"/>
         </Element>
         <Element>
             <Key ID="0x4123323A" Type="sound"/>
@@ -11775,7 +11927,7 @@
         </Element>
         <Element>
             <Key ID="0x412C60DA" Type="int"/>
-            <Value Name="Unknown"/>
+            <Value Name="BerserkAttackNumBounces"/>
         </Element>
         <Element>
             <Key ID="0x4133DBE2" Type="float"/>
@@ -11991,7 +12143,7 @@
         </Element>
         <Element>
             <Key ID="0x42420F6E" Type="Color"/>
-            <Value Name="Unknown"/>
+            <Value Name="ThermalReticleSeekerColor"/>
         </Element>
         <Element>
             <Key ID="0x424928B3" Type="GrappleBlock"/>
@@ -11999,7 +12151,7 @@
         </Element>
         <Element>
             <Key ID="0x42493AB9" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="MinMorphballStabHoldTime"/>
         </Element>
         <Element>
             <Key ID="0x424A6D37" Type="DamageInfo"/>
@@ -12035,7 +12187,7 @@
         </Element>
         <Element>
             <Key ID="0x426F2F60" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="ZipDistanceBelow"/>
         </Element>
         <Element>
             <Key ID="0x42774887" Type="float"/>
@@ -12124,6 +12276,10 @@
         <Element>
             <Key ID="0x42D0C2D2" Type="float"/>
             <Value Name="SelectedNodeScale"/>
+        </Element>
+        <Element>
+            <Key ID="0x42D38082" Type="float" NonCRC32="True"/>
+            <Value Name="RevStdPreDelay"/>
         </Element>
         <Element>
             <Key ID="0x42D71A58" Type="float"/>
@@ -12567,7 +12723,7 @@
         </Element>
         <Element>
             <Key ID="0x4566B3EF" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="TauntAfterFailedAttackChance"/>
         </Element>
         <Element>
             <Key ID="0x45694DB0" Type="SeedBoss1Stage"/>
@@ -12595,7 +12751,7 @@
         </Element>
         <Element>
             <Key ID="0x4584843B" Type="asset"/>
-            <Value Name="WPSC"/>
+            <Value Name="ShardstormProjectile"/>
         </Element>
         <Element>
             <Key ID="0x458F7B04" Type="float"/>
@@ -13107,7 +13263,7 @@
         </Element>
         <Element>
             <Key ID="0x482D569D" Type="bool"/>
-            <Value Name="Unknown"/>
+            <Value Name="AimAtLocator"/>
         </Element>
         <Element>
             <Key ID="0x4832703B" Type="sound"/>
@@ -13475,7 +13631,7 @@
         </Element>
         <Element>
             <Key ID="0x4A02103C" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="UnderwaterFogNoGravSuitDist"/>
         </Element>
         <Element>
             <Key ID="0x4A033475" Type="OceanBridgeSoundSelect"/>
@@ -13520,6 +13676,10 @@
         <Element>
             <Key ID="0x4A4B9B59" Type="Convergence"/>
             <Value Name="VerticalMotion"/>
+        </Element>
+        <Element>
+            <Key ID="0x4A503730" Type="float" NonCRC32="True"/>
+            <Value Name="ThermalHeat"/>
         </Element>
         <Element>
             <Key ID="0x4A52D20D" Type="bool"/>
@@ -13654,6 +13814,10 @@
             <Value Name="DesiredAngularSpeed"/>
         </Element>
         <Element>
+            <Key ID="0x4ACA4EFA" Type="bool" NonCRC32="True"/>
+            <Value Name="Unk Bool 8"/>
+        </Element>
+        <Element>
             <Key ID="0x4ACC5921" Type="ForestBossData"/>
             <Value Name="ForestBoss"/>
         </Element>
@@ -13747,7 +13911,7 @@
         </Element>
         <Element>
             <Key ID="0x4B2DE673" Type="int"/>
-            <Value Name="Unknown"/>
+            <Value Name="BoostTowardsPlayerInterval"/>
         </Element>
         <Element>
             <Key ID="0x4B2E9260" Type="float"/>
@@ -13992,6 +14156,10 @@
         <Element>
             <Key ID="0x4C8D664C" Type="float"/>
             <Value Name="MinJumpTime"/>
+        </Element>
+        <Element>
+            <Key ID="0x4C8FE8D6" Type="bool" NonCRC32="True"/>
+            <Value Name="ShowSkybox"/>
         </Element>
         <Element>
             <Key ID="0x4C97BE6E" Type="float"/>
@@ -14370,6 +14538,10 @@
             <Value Name="Bomb"/>
         </Element>
         <Element>
+            <Key ID="0x4EABCAE7" Type="int" NonCRC32="True"/>
+            <Value Name="BlurType"/>
+        </Element>
+        <Element>
             <Key ID="0x4EAD288E" Type="float"/>
             <Value Name="Unknown"/>
         </Element>
@@ -14443,7 +14615,7 @@
         </Element>
         <Element>
             <Key ID="0x4F0D651C" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="HudDamageLightXAngleMagnitude"/>
         </Element>
         <Element>
             <Key ID="0x4F1952AC" Type="asset"/>
@@ -14464,6 +14636,10 @@
         <Element>
             <Key ID="0x4F2CA324" Type="CameraPosition"/>
             <Value Name="PositionBehaviorVerticalAxis"/>
+        </Element>
+        <Element>
+            <Key ID="0x4F3570B3" Type="float" NonCRC32="True"/>
+            <Value Name="FadeOutDuration"/>
         </Element>
         <Element>
             <Key ID="0x4F3855A0" Type="float"/>
@@ -14527,7 +14703,7 @@
         </Element>
         <Element>
             <Key ID="0x4F7CF7D8" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="FreeLookBarOpenCloseTime"/>
         </Element>
         <Element>
             <Key ID="0x4F7FEC39" Type="RumbleFlags"/>
@@ -14572,6 +14748,10 @@
         <Element>
             <Key ID="0x4FABAC09" Type="asset"/>
             <Value Name="ConfirmString"/>
+        </Element>
+        <Element>
+            <Key ID="0x4FB5E821" Type="VectorMP1" NonCRC32="True"/>
+            <Value Name="PlatformScale"/>
         </Element>
         <Element>
             <Key ID="0x4FB8747E" Type="float"/>
@@ -14691,7 +14871,7 @@
         </Element>
         <Element>
             <Key ID="0x50812F49" Type="Vector"/>
-            <Value Name="Unknown"/>
+            <Value Name="HudDamageLightBasePosition"/>
         </Element>
         <Element>
             <Key ID="0x508520E1" Type="sound"/>
@@ -14866,6 +15046,10 @@
             <Value Name="Choice4"/>
         </Element>
         <Element>
+            <Key ID="0x5149FC12" Type="bool" NonCRC32="True"/>
+            <Value Name="Unknown 2"/>
+        </Element>
+        <Element>
             <Key ID="0x515268E5" Type="asset"/>
             <Value Name="BubbleTelegraphEffect"/>
         </Element>
@@ -14955,7 +15139,7 @@
         </Element>
         <Element>
             <Key ID="0x51DF1B80" Type="float"/>
-            <Value Name="SomethingRange"/>
+            <Value Name="SongOfShazzarAttractAmountRange"/>
         </Element>
         <Element>
             <Key ID="0x51E5C747" Type="bool"/>
@@ -15106,6 +15290,10 @@
             <Value Name="FlyInSpline1"/>
         </Element>
         <Element>
+            <Key ID="0x528A56A5" Type="flags" NonCRC32="True"/>
+            <Value Name="Visor Flags"/>
+        </Element>
+        <Element>
             <Key ID="0x528D951E" Type="float"/>
             <Value Name="BoostBallMass"/>
         </Element>
@@ -15179,7 +15367,7 @@
         </Element>
         <Element>
             <Key ID="0x530ECF07" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="JointTargetAlphaDeltaMultiplier"/>
         </Element>
         <Element>
             <Key ID="0x5318357D" Type="bool"/>
@@ -15311,7 +15499,7 @@
         </Element>
         <Element>
             <Key ID="0x538D71CB" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="Stage2UpperHealth"/>
         </Element>
         <Element>
             <Key ID="0x53963A68" Type="CharacterAnimationSet"/>
@@ -15324,6 +15512,10 @@
         <Element>
             <Key ID="0x53A7F7A7" Type="int"/>
             <Value Name="JapanTextPositionX"/>
+        </Element>
+        <Element>
+            <Key ID="0x53B5754B" Type="float" NonCRC32="True"/>
+            <Value Name="UnkFloat1"/>
         </Element>
         <Element>
             <Key ID="0x53C1D089" Type="float"/>
@@ -15378,6 +15570,10 @@
             <Value Name="AttachModel"/>
         </Element>
         <Element>
+            <Key ID="0x5407BB23" Type="asset" NonCRC32="True"/>
+            <Value Name="Sound"/>
+        </Element>
+        <Element>
             <Key ID="0x5409B2BE" Type="bool"/>
             <Value Name="PlayerAligns"/>
         </Element>
@@ -15391,7 +15587,7 @@
         </Element>
         <Element>
             <Key ID="0x54178CB8" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="AnalogDirectionRequired"/>
         </Element>
         <Element>
             <Key ID="0x54203510" Type="string"/>
@@ -15499,7 +15695,7 @@
         </Element>
         <Element>
             <Key ID="0x54CFED2A" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="BombingRunForwardPercentage"/>
         </Element>
         <Element>
             <Key ID="0x54D65CDC" Type="float"/>
@@ -15586,6 +15782,10 @@
             <Value Name="BombBossAttackSequence3"/>
         </Element>
         <Element>
+            <Key ID="0x5558F09D" Type="float" NonCRC32="True"/>
+            <Value Name="CharFadeInTime"/>
+        </Element>
+        <Element>
             <Key ID="0x555B055E" Type="ReverbProperties"/>
             <Value Name="Reverb"/>
         </Element>
@@ -15659,7 +15859,7 @@
         </Element>
         <Element>
             <Key ID="0x55B323E5" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="HudDamageLightAngleCutoff"/>
         </Element>
         <Element>
             <Key ID="0x55BB9BA8" Type="Color"/>
@@ -15831,7 +16031,7 @@
         </Element>
         <Element>
             <Key ID="0x56843943" Type="Color"/>
-            <Value Name="Unknown"/>
+            <Value Name="GrandparentNodeColor"/>
         </Element>
         <Element>
             <Key ID="0x5688683B" Type="float"/>
@@ -15892,6 +16092,10 @@
         <Element>
             <Key ID="0x56C48141" Type="BeastRiderData"/>
             <Value Name="BeastRiderProperties"/>
+        </Element>
+        <Element>
+            <Key ID="0x56E17395" Type="int" NonCRC32="True"/>
+            <Value Name="Unk Int 3"/>
         </Element>
         <Element>
             <Key ID="0x56E3CEEF" Type="float"/>
@@ -16111,7 +16315,7 @@
         </Element>
         <Element>
             <Key ID="0x5867275B" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="MaxDefendPointAttackTime"/>
         </Element>
         <Element>
             <Key ID="0x586A8F75" Type="bool"/>
@@ -16275,7 +16479,7 @@
         </Element>
         <Element>
             <Key ID="0x592FC47E" Type="bool"/>
-            <Value Name="Unknown"/>
+            <Value Name="ShouldExcludeShadows"/>
         </Element>
         <Element>
             <Key ID="0x59412843" Type="float"/>
@@ -16344,6 +16548,10 @@
         <Element>
             <Key ID="0x598D2BF3" Type="MasterLayer"/>
             <Value Name="MasterLayer4"/>
+        </Element>
+        <Element>
+            <Key ID="0x5996E5A6" Type="int" NonCRC32="True"/>
+            <Value Name="EnvFxType"/>
         </Element>
         <Element>
             <Key ID="0x5997EBE1" Type="DamageInfo"/>
@@ -16683,7 +16891,7 @@
         </Element>
         <Element>
             <Key ID="0x5BBBE79E" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="ZipDistanceBehind"/>
         </Element>
         <Element>
             <Key ID="0x5BBDBC45" Type="float"/>
@@ -16724,6 +16932,10 @@
         <Element>
             <Key ID="0x5BF27D7A" Type="float"/>
             <Value Name="ScanDotMoveMaxTime"/>
+        </Element>
+        <Element>
+            <Key ID="0x5BF53DE7" Type="int" NonCRC32="True"/>
+            <Value Name="ItemCapacity"/>
         </Element>
         <Element>
             <Key ID="0x5BF6F8E4" Type="DamageInfo"/>
@@ -16863,7 +17075,7 @@
         </Element>
         <Element>
             <Key ID="0x5CDC877D" Type="bool"/>
-            <Value Name="Unknown"/>
+            <Value Name="SelfCollides"/>
         </Element>
         <Element>
             <Key ID="0x5CE1B917" Type="enum"/>
@@ -17535,7 +17747,7 @@
         </Element>
         <Element>
             <Key ID="0x6089191D" Type="int"/>
-            <Value Name="Unknown"/>
+            <Value Name="NumSpinPointsMax"/>
         </Element>
         <Element>
             <Key ID="0x608E1757" Type="ProjectileMotionHomingMissile"/>
@@ -17615,7 +17827,7 @@
         </Element>
         <Element>
             <Key ID="0x60E63EFC" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="CloseToStashDistance"/>
         </Element>
         <Element>
             <Key ID="0x60E8322B" Type="Color"/>
@@ -17742,6 +17954,10 @@
             <Value Name="UseBalloon"/>
         </Element>
         <Element>
+            <Key ID="0x61B39963" Type="bool" NonCRC32="True"/>
+            <Value Name="Unk Bool 10"/>
+        </Element>
+        <Element>
             <Key ID="0x61C4C0EA" Type="float"/>
             <Value Name="TauntInterval"/>
         </Element>
@@ -17820,6 +18036,10 @@
         <Element>
             <Key ID="0x6248AA06" Type="int"/>
             <Value Name="MaxSplashes"/>
+        </Element>
+        <Element>
+            <Key ID="0x6251CCA7" Type="bool" NonCRC32="True"/>
+            <Value Name="Unk Bool 4"/>
         </Element>
         <Element>
             <Key ID="0x625F214B" Type="float"/>
@@ -18035,7 +18255,7 @@
         </Element>
         <Element>
             <Key ID="0x6371CDCF" Type="bool"/>
-            <Value Name="Unknown"/>
+            <Value Name="OverrideGrappleEffectTimings"/>
         </Element>
         <Element>
             <Key ID="0x6387E44B" Type="bool"/>
@@ -18115,7 +18335,7 @@
         </Element>
         <Element>
             <Key ID="0x63F5B908" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="BreakOutOfStunThreshold"/>
         </Element>
         <Element>
             <Key ID="0x63F77B98" Type="ForestBossTailPartData"/>
@@ -18695,7 +18915,7 @@
         </Element>
         <Element>
             <Key ID="0x6735F19B" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="ChanceToFireMissileSequence"/>
         </Element>
         <Element>
             <Key ID="0x673A2724" Type="float"/>
@@ -18719,7 +18939,7 @@
         </Element>
         <Element>
             <Key ID="0x6760BD02" Type="asset"/>
-            <Value Name="Unknown"/>
+            <Value Name="WarpDestinationEffect"/>
         </Element>
         <Element>
             <Key ID="0x67621600" Type="int"/>
@@ -18878,8 +19098,8 @@
             <Value Name="x02"/>
         </Element>
         <Element>
-            <Key ID="0x681F4C76" Type="UnknownStruct269"/>
-            <Value Name="UnknownStruct269"/>
+            <Key ID="0x681F4C76" Type="SuspensionBridgePlayerActionData"/>
+            <Value Name="AllowedPlayerActions"/>
         </Element>
         <Element>
             <Key ID="0x68230B65" Type="enum"/>
@@ -18912,6 +19132,10 @@
         <Element>
             <Key ID="0x68341633" Type="float"/>
             <Value Name="Something2Angle"/>
+        </Element>
+        <Element>
+            <Key ID="0x683DA5E7" Type="int" NonCRC32="True"/>
+            <Value Name="Control"/>
         </Element>
         <Element>
             <Key ID="0x68454CB4" Type="float"/>
@@ -19070,6 +19294,10 @@
             <Value Name="NonSolid"/>
         </Element>
         <Element>
+            <Key ID="0x68F9D4B6" Type="ActorInformationMP1" NonCRC32="True"/>
+            <Value Name="Actor Info"/>
+        </Element>
+        <Element>
             <Key ID="0x68FD49AE" Type="AnimGridModifierData"/>
             <Value Name="AnimGrid"/>
         </Element>
@@ -19190,8 +19418,8 @@
             <Value Name="JumpTargetPossibleSecondaryColorRed"/>
         </Element>
         <Element>
-            <Key ID="0x69B1EDE1" Type="UnknownStruct266"/>
-            <Value Name="UnknownStruct266"/>
+            <Key ID="0x69B1EDE1" Type="SpinnerPositiveImpulseData"/>
+            <Value Name="PositiveImpulse"/>
         </Element>
         <Element>
             <Key ID="0x69B8F1E4" Type="float"/>
@@ -19426,6 +19654,10 @@
             <Value Name="IceModel"/>
         </Element>
         <Element>
+            <Key ID="0x6AD8955D" Type="bool" NonCRC32="True"/>
+            <Value Name="Unk Bool 9"/>
+        </Element>
+        <Element>
             <Key ID="0x6ADE8B91" Type="CharacterAnimationSet"/>
             <Value Name="WeldingTip"/>
         </Element>
@@ -19450,6 +19682,10 @@
             <Value Name="Animation_Anim3"/>
         </Element>
         <Element>
+            <Key ID="0x6AEAEE72" Type="AnimSetMP1" NonCRC32="True"/>
+            <Value Name="AnimationInformation"/>
+        </Element>
+        <Element>
             <Key ID="0x6AF2871B" Type="float"/>
             <Value Name="Unknown"/>
         </Element>
@@ -19459,7 +19695,7 @@
         </Element>
         <Element>
             <Key ID="0x6AFE0147" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="Stage2MissileHatchOpenScale"/>
         </Element>
         <Element>
             <Key ID="0x6B01100C" Type="StaticGeometryTest"/>
@@ -19539,7 +19775,7 @@
         </Element>
         <Element>
             <Key ID="0x6B7E5F47" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="Stage3CameraHatchOpenScale"/>
         </Element>
         <Element>
             <Key ID="0x6B9F6B7C" Type="CreditsData"/>
@@ -19698,6 +19934,10 @@
             <Value Name="DetectionBox"/>
         </Element>
         <Element>
+            <Key ID="0x6C550F6B" Type="int" NonCRC32="True"/>
+            <Value Name="MaximumValue"/>
+        </Element>
+        <Element>
             <Key ID="0x6C605925" Type="int"/>
             <Value Name="MaxSwarmBots"/>
         </Element>
@@ -19799,7 +20039,7 @@
         </Element>
         <Element>
             <Key ID="0x6CCE17A9" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="MaxVerticalDriftUp"/>
         </Element>
         <Element>
             <Key ID="0x6CD8813E" Type="float"/>
@@ -20174,6 +20414,10 @@
             <Value Name="SwampKey1"/>
         </Element>
         <Element>
+            <Key ID="0x6F04EBED" Type="bool" NonCRC32="True"/>
+            <Value Name="RevHiDisable"/>
+        </Element>
+        <Element>
             <Key ID="0x6F135424" Type="int"/>
             <Value Name="MovieVolumeAfterCredits"/>
         </Element>
@@ -20271,7 +20515,7 @@
         </Element>
         <Element>
             <Key ID="0x6FC4508C" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="PathFindRootZOffset"/>
         </Element>
         <Element>
             <Key ID="0x6FCAF068" Type="float"/>
@@ -20478,6 +20722,10 @@
             <Value Name="PalmSwipe"/>
         </Element>
         <Element>
+            <Key ID="0x70E39EC6" Type="VectorMP1" NonCRC32="True"/>
+            <Value Name="Collision Scale"/>
+        </Element>
+        <Element>
             <Key ID="0x70E597D4" Type="float"/>
             <Value Name="StrafeNormalRezInterval"/>
         </Element>
@@ -20488,6 +20736,10 @@
         <Element>
             <Key ID="0x70E97166" Type="asset"/>
             <Value Name="MissileProjectile"/>
+        </Element>
+        <Element>
+            <Key ID="0x70F8474B" Type="int" NonCRC32="True"/>
+            <Value Name="Unk Int 1"/>
         </Element>
         <Element>
             <Key ID="0x70FDFCC4" Type="bool"/>
@@ -20842,6 +21094,10 @@
             <Value Name="EnragedDuration"/>
         </Element>
         <Element>
+            <Key ID="0x72FEFF35" Type="bool" NonCRC32="True"/>
+            <Value Name="RevStdDisable"/>
+        </Element>
+        <Element>
             <Key ID="0x7304DAFA" Type="bool"/>
             <Value Name="FallingDoubleJump"/>
         </Element>
@@ -20855,7 +21111,7 @@
         </Element>
         <Element>
             <Key ID="0x7312F1C1" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="MissileFreezeTimerStage2"/>
         </Element>
         <Element>
             <Key ID="0x731756F6" Type="TextGradientColors"/>
@@ -21023,7 +21279,7 @@
         </Element>
         <Element>
             <Key ID="0x742287F5" Type="DamageInfo"/>
-            <Value Name="DamageInfo"/>
+            <Value Name="InHandTalonSlashDamage"/>
         </Element>
         <Element>
             <Key ID="0x74288EF3" Type="bool"/>
@@ -21084,6 +21340,10 @@
         <Element>
             <Key ID="0x747A79CB" Type="float"/>
             <Value Name="Unknown"/>
+        </Element>
+        <Element>
+            <Key ID="0x74822F37" Type="asset" NonCRC32="True"/>
+            <Value Name="Unk GUID 4"/>
         </Element>
         <Element>
             <Key ID="0x748E43FB" Type="float"/>
@@ -21262,6 +21522,10 @@
             <Value Name="CreatureTargetHeight"/>
         </Element>
         <Element>
+            <Key ID="0x75CE4B13" Type="bool" NonCRC32="True"/>
+            <Value Name="Loop"/>
+        </Element>
+        <Element>
             <Key ID="0x75D129E8" Type="asset"/>
             <Value Name="ConfirmErase"/>
         </Element>
@@ -21360,6 +21624,10 @@
         <Element>
             <Key ID="0x764827D4" Type="CameraInterpolation"/>
             <Value Name="InterpolationBehavior"/>
+        </Element>
+        <Element>
+            <Key ID="0x765017F0" Type="int" NonCRC32="True"/>
+            <Value Name="ItemCount"/>
         </Element>
         <Element>
             <Key ID="0x7651EC00" Type="DamageInfo"/>
@@ -21462,6 +21730,10 @@
             <Value Name="MaxBeamSoundPercent"/>
         </Element>
         <Element>
+            <Key ID="0x76BE91D5" Type="int" NonCRC32="True"/>
+            <Value Name="Capacity"/>
+        </Element>
+        <Element>
             <Key ID="0x76BEA905" Type="TrainTrackManagerSequenceInstData"/>
             <Value Name="U"/>
         </Element>
@@ -21518,6 +21790,10 @@
             <Value Name="EnviroVisor"/>
         </Element>
         <Element>
+            <Key ID="0x77066D1B" Type="bool" NonCRC32="True"/>
+            <Value Name="Unk Bool 2"/>
+        </Element>
+        <Element>
             <Key ID="0x770BCD3B" Type="asset"/>
             <Value Name="BackCore"/>
         </Element>
@@ -21540,6 +21816,10 @@
         <Element>
             <Key ID="0x77210167" Type="DamageVulnerability"/>
             <Value Name="SuckAirVulnerability"/>
+        </Element>
+        <Element>
+            <Key ID="0x772126E5" Type="int" NonCRC32="True"/>
+            <Value Name="FeedbackR"/>
         </Element>
         <Element>
             <Key ID="0x7721DEEA" Type="float"/>
@@ -21571,7 +21851,7 @@
         </Element>
         <Element>
             <Key ID="0x775362CF" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="MissileFreezeChanceStage1"/>
         </Element>
         <Element>
             <Key ID="0x7755F349" Type="bool"/>
@@ -21819,7 +22099,7 @@
         </Element>
         <Element>
             <Key ID="0x78871CE9" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="ChanceToFireHugeMissile"/>
         </Element>
         <Element>
             <Key ID="0x7887F42D" Type="RobotChickenSumoAttackData"/>
@@ -21962,8 +22242,8 @@
             <Value Name="Sound_SpiderballFastRolling"/>
         </Element>
         <Element>
-            <Key ID="0x7971E068" Type="UnknownStruct48"/>
-            <Value Name="UnknownStruct48"/>
+            <Key ID="0x7971E068" Type="NightBarbSwarmData"/>
+            <Value Name="NightBarbSwarmProperties"/>
         </Element>
         <Element>
             <Key ID="0x7975982C" Type="float"/>
@@ -22087,7 +22367,7 @@
         </Element>
         <Element>
             <Key ID="0x79E70805" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="UpAdditiveIntoTime"/>
         </Element>
         <Element>
             <Key ID="0x79EA6F12" Type="Color"/>
@@ -22100,6 +22380,10 @@
         <Element>
             <Key ID="0x79F18548" Type="float"/>
             <Value Name="OrbitLockGUIRotationTime"/>
+        </Element>
+        <Element>
+            <Key ID="0x79F25D24" Type="bool" NonCRC32="True"/>
+            <Value Name="AutoReset"/>
         </Element>
         <Element>
             <Key ID="0x79F5A375" Type="bool"/>
@@ -22339,7 +22623,11 @@
         </Element>
         <Element>
             <Key ID="0x7B21E31A" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="BoostBallCrystalStunTime"/>
+        </Element>
+        <Element>
+            <Key ID="0x7B33383A" Type="asset" NonCRC32="True"/>
+            <Value Name="Song"/>
         </Element>
         <Element>
             <Key ID="0x7B363100" Type="bool"/>
@@ -22359,7 +22647,7 @@
         </Element>
         <Element>
             <Key ID="0x7B48E6F9" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="LockDaggerConstrictedScale"/>
         </Element>
         <Element>
             <Key ID="0x7B497313" Type="float"/>
@@ -22827,7 +23115,7 @@
         </Element>
         <Element>
             <Key ID="0x7E1338F8" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="SlopDistance"/>
         </Element>
         <Element>
             <Key ID="0x7E192395" Type="float"/>
@@ -22860,6 +23148,10 @@
         <Element>
             <Key ID="0x7E3B3184" Type="VolcanoBossGridAnimData"/>
             <Value Name="GridAnimData"/>
+        </Element>
+        <Element>
+            <Key ID="0x7E405EE2" Type="bool" NonCRC32="True"/>
+            <Value Name="Unk Bool 3"/>
         </Element>
         <Element>
             <Key ID="0x7E4359D1" Type="int"/>
@@ -22907,7 +23199,7 @@
         </Element>
         <Element>
             <Key ID="0x7E922362" Type="bool"/>
-            <Value Name="Unknown"/>
+            <Value Name="UseNewHyperModeTimers"/>
         </Element>
         <Element>
             <Key ID="0x7EA45F85" Type="PlayerControls"/>
@@ -23003,7 +23295,7 @@
         </Element>
         <Element>
             <Key ID="0x7F1279E1" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="StopTestMinTimePaused"/>
         </Element>
         <Element>
             <Key ID="0x7F127AEA" Type="float"/>
@@ -23024,6 +23316,10 @@
         <Element>
             <Key ID="0x7F2A8353" Type="bool"/>
             <Value Name="IsMorphTarget"/>
+        </Element>
+        <Element>
+            <Key ID="0x7F2AAF7D" Type="float" NonCRC32="True"/>
+            <Value Name="Life Time"/>
         </Element>
         <Element>
             <Key ID="0x7F30924C" Type="float"/>
@@ -23112,6 +23408,10 @@
         <Element>
             <Key ID="0x7F8C4C69" Type="float"/>
             <Value Name="BodyDamageMultiplier"/>
+        </Element>
+        <Element>
+            <Key ID="0x7F9499B2" Type="float" NonCRC32="True"/>
+            <Value Name="z"/>
         </Element>
         <Element>
             <Key ID="0x7F96D93C" Type="characteranimation"/>
@@ -23240,6 +23540,10 @@
         <Element>
             <Key ID="0x80279E8A" Type="Color"/>
             <Value Name="LockedOnIndicatorSlot3Color"/>
+        </Element>
+        <Element>
+            <Key ID="0x802A053A" Type="asset" NonCRC32="True"/>
+            <Value Name="Unk GUID 3"/>
         </Element>
         <Element>
             <Key ID="0x802B706E" Type="float"/>
@@ -23407,7 +23711,7 @@
         </Element>
         <Element>
             <Key ID="0x80C6880F" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="JumpShotHoverTime"/>
         </Element>
         <Element>
             <Key ID="0x80C6A38D" Type="AnimationSet"/>
@@ -23475,7 +23779,7 @@
         </Element>
         <Element>
             <Key ID="0x810F3185" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="MaxFirstPersonStabHoldTime"/>
         </Element>
         <Element>
             <Key ID="0x81170D21" Type="float"/>
@@ -23738,6 +24042,10 @@
             <Value Name="SwingDelayDifferent"/>
         </Element>
         <Element>
+            <Key ID="0x82955270" Type="int" NonCRC32="True"/>
+            <Value Name="Volume"/>
+        </Element>
+        <Element>
             <Key ID="0x8299E96E" Type="float"/>
             <Value Name="JumpTargetPossibleSecondaryColorBlue"/>
         </Element>
@@ -23755,7 +24063,7 @@
         </Element>
         <Element>
             <Key ID="0x82BAD3EE" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="SilhouetteJitter"/>
         </Element>
         <Element>
             <Key ID="0x82BD3B10" Type="float"/>
@@ -23808,6 +24116,10 @@
         <Element>
             <Key ID="0x82EE63C8" Type="asset"/>
             <Value Name="WheelTumbleWorldCollision"/>
+        </Element>
+        <Element>
+            <Key ID="0x82F75015" Type="bool" NonCRC32="True"/>
+            <Value Name="Unknown 1"/>
         </Element>
         <Element>
             <Key ID="0x83040135" Type="Color"/>
@@ -23890,12 +24202,20 @@
             <Value Name="PowerDownTime"/>
         </Element>
         <Element>
+            <Key ID="0x838C35FF" Type="int" NonCRC32="True"/>
+            <Value Name="Pan"/>
+        </Element>
+        <Element>
             <Key ID="0x838EE838" Type="DefenseMechanoidData"/>
             <Value Name="DefenseMechEliteDifficultyProperties"/>
         </Element>
         <Element>
             <Key ID="0x83967AD2" Type="int"/>
             <Value Name="HyperModeBurstShotsMin"/>
+        </Element>
+        <Element>
+            <Key ID="0x83997BE9" Type="float" NonCRC32="True"/>
+            <Value Name="RevHiPreDelay"/>
         </Element>
         <Element>
             <Key ID="0x839D50E7" Type="JungleBoss1AttackSetChoice"/>
@@ -23919,7 +24239,7 @@
         </Element>
         <Element>
             <Key ID="0x83BC1DE7" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="LightFlyer2CircleBreakDamage"/>
         </Element>
         <Element>
             <Key ID="0x83C30BD9" Type="float"/>
@@ -23983,7 +24303,7 @@
         </Element>
         <Element>
             <Key ID="0x84368D03" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="WorldCollisionCubeSize"/>
         </Element>
         <Element>
             <Key ID="0x844AB6B0" Type="Color"/>
@@ -24159,7 +24479,7 @@
         </Element>
         <Element>
             <Key ID="0x850FB518" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="BaseScoreBombToss"/>
         </Element>
         <Element>
             <Key ID="0x85142576" Type="characteranimation"/>
@@ -24192,6 +24512,10 @@
         <Element>
             <Key ID="0x852D3BB0" Type="float"/>
             <Value Name="BabyMetroidEnergySourceCheckTimeInterval"/>
+        </Element>
+        <Element>
+            <Key ID="0x853F438A" Type="VectorMP1" NonCRC32="True"/>
+            <Value Name="Unk Vec 3"/>
         </Element>
         <Element>
             <Key ID="0x85437C89" Type="float"/>
@@ -24267,7 +24591,7 @@
         </Element>
         <Element>
             <Key ID="0x85C31390" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="HudDamageLightZAngleMagnitude"/>
         </Element>
         <Element>
             <Key ID="0x85CEA266" Type="bool"/>
@@ -24280,6 +24604,10 @@
         <Element>
             <Key ID="0x85D4691C" Type="bool"/>
             <Value Name="Unknown"/>
+        </Element>
+        <Element>
+            <Key ID="0x85D4A657" Type="asset" NonCRC32="True"/>
+            <Value Name="Skybox"/>
         </Element>
         <Element>
             <Key ID="0x85DCA565" Type="ShockWaveInfo"/>
@@ -24359,7 +24687,7 @@
         </Element>
         <Element>
             <Key ID="0x86521C41" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="BaseScoreBombSpread"/>
         </Element>
         <Element>
             <Key ID="0x865322CA" Type="bool"/>
@@ -24454,6 +24782,10 @@
             <Value Name="FaceLightQuadraticAttenuationScalar"/>
         </Element>
         <Element>
+            <Key ID="0x86BD23B4" Type="int" NonCRC32="True"/>
+            <Value Name="Load"/>
+        </Element>
+        <Element>
             <Key ID="0x86C887A5" Type="bool"/>
             <Value Name="CloudInEcho"/>
         </Element>
@@ -24479,7 +24811,7 @@
         </Element>
         <Element>
             <Key ID="0x86EC276A" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="DashMouthCollisionRadius"/>
         </Element>
         <Element>
             <Key ID="0x86FB5A9B" Type="bool"/>
@@ -24539,7 +24871,7 @@
         </Element>
         <Element>
             <Key ID="0x875D59F9" Type="bool"/>
-            <Value Name="Unknown"/>
+            <Value Name="SwoopFromRequest"/>
         </Element>
         <Element>
             <Key ID="0x87613768" Type="bool"/>
@@ -24610,12 +24942,16 @@
             <Value Name="RewardModel"/>
         </Element>
         <Element>
+            <Key ID="0x87C03A01" Type="pooledstring" NonCRC32="True"/>
+            <Value Name="str2"/>
+        </Element>
+        <Element>
             <Key ID="0x87C20643" Type="float"/>
             <Value Name="PhazonHyperCannonChance"/>
         </Element>
         <Element>
             <Key ID="0x87C38060" Type="bool"/>
-            <Value Name="Unknown"/>
+            <Value Name="WideLocomotion"/>
         </Element>
         <Element>
             <Key ID="0x87C8B399" Type="bool"/>
@@ -24859,7 +25195,7 @@
         </Element>
         <Element>
             <Key ID="0x8922AF69" Type="int"/>
-            <Value Name="Unknown"/>
+            <Value Name="HUDDefaultY"/>
         </Element>
         <Element>
             <Key ID="0x8927B141" Type="Vector"/>
@@ -24887,7 +25223,7 @@
         </Element>
         <Element>
             <Key ID="0x894C2B5D" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="BlowOutVisorTime"/>
         </Element>
         <Element>
             <Key ID="0x895A47FB" Type="float"/>
@@ -25070,6 +25406,10 @@
             <Value Name="UseTimeToCompleteBlock"/>
         </Element>
         <Element>
+            <Key ID="0x8A410818" Type="bool" NonCRC32="True"/>
+            <Value Name="Unk Bool 1"/>
+        </Element>
+        <Element>
             <Key ID="0x8A4C3F96" Type="VolcanoBossGridAnimSetData"/>
             <Value Name="HandSwipe"/>
         </Element>
@@ -25114,6 +25454,10 @@
             <Value Name="Pitch"/>
         </Element>
         <Element>
+            <Key ID="0x8A7AFF22" Type="float" NonCRC32="True"/>
+            <Value Name="G"/>
+        </Element>
+        <Element>
             <Key ID="0x8A7B245F" Type="float"/>
             <Value Name="ScanCameraSpeed"/>
         </Element>
@@ -25123,7 +25467,7 @@
         </Element>
         <Element>
             <Key ID="0x8A821FEE" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="TargetingStartY"/>
         </Element>
         <Element>
             <Key ID="0x8A834618" Type="float"/>
@@ -25443,7 +25787,7 @@
         </Element>
         <Element>
             <Key ID="0x8C63F9D0" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="Stage2CameraHatchOpenScale"/>
         </Element>
         <Element>
             <Key ID="0x8C6A34AD" Type="OceanBridgeModelSelect"/>
@@ -25523,7 +25867,7 @@
         </Element>
         <Element>
             <Key ID="0x8CD7444D" Type="bool"/>
-            <Value Name="Unknown"/>
+            <Value Name="UsePathMeshAvoidance"/>
         </Element>
         <Element>
             <Key ID="0x8CDE5BD9" Type="ProjectileRenderCharacter"/>
@@ -25531,7 +25875,7 @@
         </Element>
         <Element>
             <Key ID="0x8CE1176E" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="ModelBoxPadding"/>
         </Element>
         <Element>
             <Key ID="0x8CE161CB" Type="enum"/>
@@ -25783,7 +26127,7 @@
         </Element>
         <Element>
             <Key ID="0x8E2A47CE" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="ShockwaveInaccuracy"/>
         </Element>
         <Element>
             <Key ID="0x8E30F547" Type="asset"/>
@@ -25815,7 +26159,7 @@
         </Element>
         <Element>
             <Key ID="0x8E55276E" Type="Vector"/>
-            <Value Name="Unknown"/>
+            <Value Name="FixedBounceVelocity"/>
         </Element>
         <Element>
             <Key ID="0x8E5F1638" Type="float"/>
@@ -26063,7 +26407,7 @@
         </Element>
         <Element>
             <Key ID="0x8F922C1C" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="MaxVelocityTowardSpline"/>
         </Element>
         <Element>
             <Key ID="0x8F9A085F" Type="float"/>
@@ -26122,6 +26466,14 @@
             <Value Name="MinimumMissileTime"/>
         </Element>
         <Element>
+            <Key ID="0x90003FF6" Type="int" NonCRC32="True"/>
+            <Value Name="OutputL"/>
+        </Element>
+        <Element>
+            <Key ID="0x90075D55" Type="float" NonCRC32="True"/>
+            <Value Name="Unk Float 2"/>
+        </Element>
+        <Element>
             <Key ID="0x900A62F6" Type="float"/>
             <Value Name="HungryPhaseOutChanceRegen"/>
         </Element>
@@ -26167,7 +26519,7 @@
         </Element>
         <Element>
             <Key ID="0x905063F4" Type="bool"/>
-            <Value Name="Unknown"/>
+            <Value Name="HasTwoHandOrbGrab"/>
         </Element>
         <Element>
             <Key ID="0x905289AC" Type="SpindlePositionInterpolant"/>
@@ -26307,7 +26659,7 @@
         </Element>
         <Element>
             <Key ID="0x910AD1E0" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="TauntAfterSuccessfulAttackChance"/>
         </Element>
         <Element>
             <Key ID="0x911A2476" Type="bool"/>
@@ -26400,6 +26752,10 @@
         <Element>
             <Key ID="0x919D7DE0" Type="choice"/>
             <Value Name="GunToggleHolster"/>
+        </Element>
+        <Element>
+            <Key ID="0x91A53221" Type="asset" NonCRC32="True"/>
+            <Value Name="Unk GUID"/>
         </Element>
         <Element>
             <Key ID="0x91A9880D" Type="float"/>
@@ -26543,7 +26899,7 @@
         </Element>
         <Element>
             <Key ID="0x92827035" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="SwarmerScale"/>
         </Element>
         <Element>
             <Key ID="0x92869052" Type="enum"/>
@@ -26675,7 +27031,7 @@
         </Element>
         <Element>
             <Key ID="0x934E82B5" Type="asset"/>
-            <Value Name="PART"/>
+            <Value Name="InflatedDeathEffect"/>
         </Element>
         <Element>
             <Key ID="0x935DFCFA" Type="bool"/>
@@ -26998,6 +27354,10 @@
             <Value Name="PanVariance"/>
         </Element>
         <Element>
+            <Key ID="0x952E3BAD" Type="bool" NonCRC32="True"/>
+            <Value Name="UnkBool2"/>
+        </Element>
+        <Element>
             <Key ID="0x95371A32" Type="SandBossStampedeData"/>
             <Value Name="StampedeProperties"/>
         </Element>
@@ -27231,7 +27591,7 @@
         </Element>
         <Element>
             <Key ID="0x963C1729" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="TensioningTime"/>
         </Element>
         <Element>
             <Key ID="0x963E45F6" Type="PlayerType"/>
@@ -27454,6 +27814,10 @@
             <Value Name="DrawsShadow"/>
         </Element>
         <Element>
+            <Key ID="0x977347D4" Type="float" NonCRC32="True"/>
+            <Value Name="UnkFloat2"/>
+        </Element>
+        <Element>
             <Key ID="0x9774749D" Type="float"/>
             <Value Name="AimMaxAngleDown"/>
         </Element>
@@ -27582,8 +27946,12 @@
             <Value Name="Unknown"/>
         </Element>
         <Element>
+            <Key ID="0x980B33E8" Type="asset" NonCRC32="True"/>
+            <Value Name="Text"/>
+        </Element>
+        <Element>
             <Key ID="0x980C9FDC" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="DashDistancePastPlayer"/>
         </Element>
         <Element>
             <Key ID="0x980D701A" Type="float"/>
@@ -27591,7 +27959,7 @@
         </Element>
         <Element>
             <Key ID="0x98106EE2" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="MinHealthThisStage"/>
         </Element>
         <Element>
             <Key ID="0x981263D3" Type="asset"/>
@@ -27667,7 +28035,7 @@
         </Element>
         <Element>
             <Key ID="0x985F72FD" Type="sound"/>
-            <Value Name="Sound"/>
+            <Value Name="JumpAttackShockWaveTravelSound"/>
         </Element>
         <Element>
             <Key ID="0x98620B92" Type="RevolutionControl"/>
@@ -27695,7 +28063,11 @@
         </Element>
         <Element>
             <Key ID="0x9888C19C" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="StopTestBufferDist"/>
+        </Element>
+        <Element>
+            <Key ID="0x98A3ECA5" Type="float" NonCRC32="True"/>
+            <Value Name="RevStdColoration"/>
         </Element>
         <Element>
             <Key ID="0x98C27ED7" Type="TrainTrackManagerSequenceChainInstData"/>
@@ -27955,11 +28327,15 @@
         </Element>
         <Element>
             <Key ID="0x9A5D81FA" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="TauntAfterFailedEnragedAttackChance"/>
         </Element>
         <Element>
             <Key ID="0x9A5EBA1C" Type="float"/>
             <Value Name="AdvancedRotationalAccelLava"/>
+        </Element>
+        <Element>
+            <Key ID="0x9A5FFB6C" Type="asset" NonCRC32="True"/>
+            <Value Name="Area"/>
         </Element>
         <Element>
             <Key ID="0x9A6210D3" Type="bool"/>
@@ -28083,7 +28459,7 @@
         </Element>
         <Element>
             <Key ID="0x9AF26C4E" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="SafeHopRadius"/>
         </Element>
         <Element>
             <Key ID="0x9AF3FD16" Type="bool"/>
@@ -28187,7 +28563,7 @@
         </Element>
         <Element>
             <Key ID="0x9B970087" Type="int"/>
-            <Value Name="Unknown"/>
+            <Value Name="HUDDefaultZ"/>
         </Element>
         <Element>
             <Key ID="0x9B980788" Type="float"/>
@@ -28291,7 +28667,7 @@
         </Element>
         <Element>
             <Key ID="0x9C27EA0D" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="AbortFlipSwitchDamage"/>
         </Element>
         <Element>
             <Key ID="0x9C30FF96" Type="bool"/>
@@ -28339,7 +28715,7 @@
         </Element>
         <Element>
             <Key ID="0x9C7F3B23" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="ArmorHPInStage2"/>
         </Element>
         <Element>
             <Key ID="0x9C8094F5" Type="GrappleData"/>
@@ -28368,6 +28744,10 @@
         <Element>
             <Key ID="0x9CA8F357" Type="float"/>
             <Value Name="JetPackFlameSpeedMin"/>
+        </Element>
+        <Element>
+            <Key ID="0x9CAF8D12" Type="int" NonCRC32="True"/>
+            <Value Name="Unk Int 2"/>
         </Element>
         <Element>
             <Key ID="0x9CAFFE7B" Type="ModalParameters"/>
@@ -28439,7 +28819,7 @@
         </Element>
         <Element>
             <Key ID="0x9D0C992F" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="HoldTimeRequired"/>
         </Element>
         <Element>
             <Key ID="0x9D1A67A8" Type="asset"/>
@@ -28447,7 +28827,7 @@
         </Element>
         <Element>
             <Key ID="0x9D24604F" Type="GrappleBlock"/>
-            <Value Name="GrappleBlock"/>
+            <Value Name="PlayerEnragedGrappleBlock"/>
         </Element>
         <Element>
             <Key ID="0x9D331279" Type="int"/>
@@ -28846,12 +29226,20 @@
             <Value Name="ArmorModel5"/>
         </Element>
         <Element>
+            <Key ID="0x9FC75F94" Type="float" NonCRC32="True"/>
+            <Value Name="ChorusBaseDelay"/>
+        </Element>
+        <Element>
             <Key ID="0x9FCD4E38" Type="RubiksPuzzleData"/>
             <Value Name="RubiksPuzzleProperties"/>
         </Element>
         <Element>
             <Key ID="0x9FD338FC" Type="Color"/>
             <Value Name="OuterColor"/>
+        </Element>
+        <Element>
+            <Key ID="0x9FDBD2F6" Type="int" NonCRC32="True"/>
+            <Value Name="Amount"/>
         </Element>
         <Element>
             <Key ID="0x9FDF211A" Type="float"/>
@@ -29007,7 +29395,7 @@
         </Element>
         <Element>
             <Key ID="0xA0ACE6AE" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="DashMouthChargeStunThreshold"/>
         </Element>
         <Element>
             <Key ID="0xA0ADD2DF" Type="enum"/>
@@ -29275,7 +29663,11 @@
         </Element>
         <Element>
             <Key ID="0xA1ECC54B" Type="string"/>
-            <Value Name="Unknown"/>
+            <Value Name="LUAScript"/>
+        </Element>
+        <Element>
+            <Key ID="0xA1ECC54B" Type="scriptcode"/>
+            <Value Name="LUAScript"/>
         </Element>
         <Element>
             <Key ID="0xA1ED5408" Type="bool"/>
@@ -29610,6 +30002,10 @@
             <Value Name="Unknown"/>
         </Element>
         <Element>
+            <Key ID="0xA3B340A0" Type="bool" NonCRC32="True"/>
+            <Value Name="Delay"/>
+        </Element>
+        <Element>
             <Key ID="0xA3B39766" Type="sound"/>
             <Value Name="PirateFireShotSound"/>
         </Element>
@@ -29735,7 +30131,7 @@
         </Element>
         <Element>
             <Key ID="0xA439CA6A" Type="bool"/>
-            <Value Name="Unknown"/>
+            <Value Name="UseTotalTimeToComplete"/>
         </Element>
         <Element>
             <Key ID="0xA442B4A3" Type="WeaponVulnerability"/>
@@ -29815,7 +30211,7 @@
         </Element>
         <Element>
             <Key ID="0xA4CB7B3C" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="InHandTalonSlashDamageThreshold"/>
         </Element>
         <Element>
             <Key ID="0xA4CCE30F" Type="float"/>
@@ -29916,6 +30312,10 @@
         <Element>
             <Key ID="0xA588AFD1" Type="float"/>
             <Value Name="HeartExposedTime"/>
+        </Element>
+        <Element>
+            <Key ID="0xA589D885" Type="asset" NonCRC32="True"/>
+            <Value Name="id"/>
         </Element>
         <Element>
             <Key ID="0xA58CE476" Type="float"/>
@@ -30043,7 +30443,7 @@
         </Element>
         <Element>
             <Key ID="0xA65F4B32" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="ChanceToFireBurstShot"/>
         </Element>
         <Element>
             <Key ID="0xA6609CC5" Type="Color"/>
@@ -30060,6 +30460,10 @@
         <Element>
             <Key ID="0xA681D655" Type="GraphicalTransitionTexture"/>
             <Value Name="BlackScreen"/>
+        </Element>
+        <Element>
+            <Key ID="0xA6931C09" Type="bool" NonCRC32="True"/>
+            <Value Name="UnkBool1"/>
         </Element>
         <Element>
             <Key ID="0xA6938C8E" Type="float"/>
@@ -30303,7 +30707,7 @@
         </Element>
         <Element>
             <Key ID="0xA77F2FE5" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="TimePhasedOutMin"/>
         </Element>
         <Element>
             <Key ID="0xA77F6212" Type="float"/>
@@ -30364,6 +30768,10 @@
         <Element>
             <Key ID="0xA7A8C42A" Type="float"/>
             <Value Name="MaxGroundPoundDistance"/>
+        </Element>
+        <Element>
+            <Key ID="0xA7B31F8E" Type="asset" NonCRC32="True"/>
+            <Value Name="Platform"/>
         </Element>
         <Element>
             <Key ID="0xA7BDC4F8" Type="float"/>
@@ -30610,6 +31018,10 @@
             <Value Name="AttachPositionDepthMin"/>
         </Element>
         <Element>
+            <Key ID="0xA936D90D" Type="float" NonCRC32="True"/>
+            <Value Name="DelayBeforeShow"/>
+        </Element>
+        <Element>
             <Key ID="0xA938BF39" Type="Color"/>
             <Value Name="MainFontOutlineColor"/>
         </Element>
@@ -30791,7 +31203,7 @@
         </Element>
         <Element>
             <Key ID="0xAA19D1DC" Type="DamageInfo"/>
-            <Value Name="DamageInfo"/>
+            <Value Name="BiostaticShockDamage"/>
         </Element>
         <Element>
             <Key ID="0xAA2BEE9A" Type="ReptilicusHunterHyperMode"/>
@@ -30883,7 +31295,7 @@
         </Element>
         <Element>
             <Key ID="0xAAD0B493" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="MaxVerticalDriftDown"/>
         </Element>
         <Element>
             <Key ID="0xAADAABB8" Type="sound"/>
@@ -30911,7 +31323,7 @@
         </Element>
         <Element>
             <Key ID="0xAAFF9224" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="NormalContinuousDamagePulseCycleTime"/>
         </Element>
         <Element>
             <Key ID="0xAB03D22B" Type="TrainTrackManagerSequenceInstData"/>
@@ -30927,7 +31339,7 @@
         </Element>
         <Element>
             <Key ID="0xAB0B9AC4" Type="bool"/>
-            <Value Name="Unknown"/>
+            <Value Name="AlwaysFacingCSI"/>
         </Element>
         <Element>
             <Key ID="0xAB0D65EB" Type="float"/>
@@ -30987,7 +31399,7 @@
         </Element>
         <Element>
             <Key ID="0xAB46A8C3" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="BelowBeamVisorBlowOutMaxSize"/>
         </Element>
         <Element>
             <Key ID="0xAB47975F" Type="BehaviorData"/>
@@ -31012,6 +31424,10 @@
         <Element>
             <Key ID="0xAB67D302" Type="float"/>
             <Value Name="SideScrollerSpeed"/>
+        </Element>
+        <Element>
+            <Key ID="0xAB68F7A7" Type="asset" NonCRC32="True"/>
+            <Value Name="Unk GUID 2"/>
         </Element>
         <Element>
             <Key ID="0xAB783F75" Type="asset"/>
@@ -31335,7 +31751,7 @@
         </Element>
         <Element>
             <Key ID="0xAD422D66" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="NormalMouthCollisionRadius"/>
         </Element>
         <Element>
             <Key ID="0xAD4715A8" Type="float"/>
@@ -31431,7 +31847,7 @@
         </Element>
         <Element>
             <Key ID="0xADB1D371" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="SlopDistFromSpline"/>
         </Element>
         <Element>
             <Key ID="0xADB34FB1" Type="TrainTrackManagerSequenceInstData"/>
@@ -31451,7 +31867,7 @@
         </Element>
         <Element>
             <Key ID="0xADCB24C3" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="MaxMorphballStabHoldTime"/>
         </Element>
         <Element>
             <Key ID="0xADCBB494" Type="float"/>
@@ -31695,11 +32111,11 @@
         </Element>
         <Element>
             <Key ID="0xAED07218" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="MinFirstPersonStabHoldTime"/>
         </Element>
         <Element>
             <Key ID="0xAED1FBA2" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="StopTestConeAngle"/>
         </Element>
         <Element>
             <Key ID="0xAED23ABC" Type="AudioPlaybackParms"/>
@@ -31754,6 +32170,10 @@
             <Value Name="Sound_FormCircSaw"/>
         </Element>
         <Element>
+            <Key ID="0xAF24623A" Type="int" NonCRC32="True"/>
+            <Value Name="DelayS"/>
+        </Element>
+        <Element>
             <Key ID="0xAF270C93" Type="float"/>
             <Value Name="WanderDistance"/>
         </Element>
@@ -31792,6 +32212,10 @@
         <Element>
             <Key ID="0xAF4FAE74" Type="asset"/>
             <Value Name="DarkShieldPop"/>
+        </Element>
+        <Element>
+            <Key ID="0xAF510B78" Type="VisorMP1" NonCRC32="True"/>
+            <Value Name="Visor"/>
         </Element>
         <Element>
             <Key ID="0xAF57FA7C" Type="Color"/>
@@ -31843,7 +32267,7 @@
         </Element>
         <Element>
             <Key ID="0xAF8C9223" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="BreathBeamLag"/>
         </Element>
         <Element>
             <Key ID="0xAF902412" Type="float"/>
@@ -32282,6 +32706,10 @@
             <Value Name="GetMaxZoomFromZoomSpline"/>
         </Element>
         <Element>
+            <Key ID="0xB222556A" Type="int" NonCRC32="True"/>
+            <Value Name="Water Sort Type"/>
+        </Element>
+        <Element>
             <Key ID="0xB22F0DD3" Type="float"/>
             <Value Name="PhaseInTimeMax"/>
         </Element>
@@ -32519,7 +32947,7 @@
         </Element>
         <Element>
             <Key ID="0xB35F3997" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="RepairDist2D"/>
         </Element>
         <Element>
             <Key ID="0xB3673269" Type="asset"/>
@@ -32571,7 +32999,7 @@
         </Element>
         <Element>
             <Key ID="0xB39833C0" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="MinOrbitBreakIntensity"/>
         </Element>
         <Element>
             <Key ID="0xB39A8A36" Type="int"/>
@@ -32643,7 +33071,7 @@
         </Element>
         <Element>
             <Key ID="0xB3F30B93" Type="float"/>
-            <Value Name="SomethingNear"/>
+            <Value Name="SongOfShazzarAttractAmountNear"/>
         </Element>
         <Element>
             <Key ID="0xB3F4EE57" Type="float"/>
@@ -32675,7 +33103,7 @@
         </Element>
         <Element>
             <Key ID="0xB40C6FBF" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="Stage3SpeedupPercent"/>
         </Element>
         <Element>
             <Key ID="0xB4135CDD" Type="Color"/>
@@ -32827,7 +33255,7 @@
         </Element>
         <Element>
             <Key ID="0xB5049BBB" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="HealthReplenishThreshold1"/>
         </Element>
         <Element>
             <Key ID="0xB515DD12" Type="float"/>
@@ -33219,7 +33647,7 @@
         </Element>
         <Element>
             <Key ID="0xB7329CEC" Type="bool"/>
-            <Value Name="Unknown"/>
+            <Value Name="FudgeProjection"/>
         </Element>
         <Element>
             <Key ID="0xB7346005" Type="RevolutionControl"/>
@@ -33343,7 +33771,7 @@
         </Element>
         <Element>
             <Key ID="0xB7E53921" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="MinDefendPointAttackTime"/>
         </Element>
         <Element>
             <Key ID="0xB7ECDCF9" Type="DamageVulnerability"/>
@@ -33403,7 +33831,11 @@
         </Element>
         <Element>
             <Key ID="0xB84C1410" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="MinNextPulseTimeLowHealth"/>
+        </Element>
+        <Element>
+            <Key ID="0xB84CDEEE" Type="bool" NonCRC32="True"/>
+            <Value Name="Opened"/>
         </Element>
         <Element>
             <Key ID="0xB851D54F" Type="int"/>
@@ -33412,6 +33844,10 @@
         <Element>
             <Key ID="0xB85AEF47" Type="asset"/>
             <Value Name="QuitConfirm"/>
+        </Element>
+        <Element>
+            <Key ID="0xB862F41F" Type="int" NonCRC32="True"/>
+            <Value Name="Volume"/>
         </Element>
         <Element>
             <Key ID="0xB8652FE4" Type="float"/>
@@ -33444,6 +33880,10 @@
         <Element>
             <Key ID="0xB897117A" Type="Color"/>
             <Value Name="DarkMapUnvisitedOutlineColor"/>
+        </Element>
+        <Element>
+            <Key ID="0xB8991467" Type="float" NonCRC32="True"/>
+            <Value Name="RevHiMix"/>
         </Element>
         <Element>
             <Key ID="0xB8995DC4" Type="float"/>
@@ -33488,6 +33928,10 @@
         <Element>
             <Key ID="0xB8C15F15" Type="SandwormAttackSequence"/>
             <Value Name="BombBossAttackSequence1"/>
+        </Element>
+        <Element>
+            <Key ID="0xB8D54E2C" Type="pooledstring" NonCRC32="True"/>
+            <Value Name="UnkStr"/>
         </Element>
         <Element>
             <Key ID="0xB8D62DDF" Type="float"/>
@@ -33570,6 +34014,10 @@
             <Value Name="BeamWidth"/>
         </Element>
         <Element>
+            <Key ID="0xB9570750" Type="float" NonCRC32="True"/>
+            <Value Name="TimeOut"/>
+        </Element>
+        <Element>
             <Key ID="0xB95725AC" Type="float"/>
             <Value Name="SplineBobRate"/>
         </Element>
@@ -33631,7 +34079,7 @@
         </Element>
         <Element>
             <Key ID="0xB9A462FD" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="StopTestConeOffsetDist"/>
         </Element>
         <Element>
             <Key ID="0xB9A97FEE" Type="CheckpointData"/>
@@ -33726,6 +34174,10 @@
             <Value Name="DeathEffect3Scale"/>
         </Element>
         <Element>
+            <Key ID="0xBA38A80B" Type="MapInfoMP1" NonCRC32="True"/>
+            <Value Name="Map Info"/>
+        </Element>
+        <Element>
             <Key ID="0xBA3EF7EA" Type="float"/>
             <Value Name="Unknown"/>
         </Element>
@@ -33792,6 +34244,10 @@
         <Element>
             <Key ID="0xBA84F23E" Type="SpinnerData"/>
             <Value Name="SpinnerData"/>
+        </Element>
+        <Element>
+            <Key ID="0xBA89B4E8" Type="int" NonCRC32="True"/>
+            <Value Name="Unk Int"/>
         </Element>
         <Element>
             <Key ID="0xBA8CB0F2" Type="float"/>
@@ -33918,6 +34374,10 @@
             <Value Name="AttractionDistance"/>
         </Element>
         <Element>
+            <Key ID="0xBB3AE62A" Type="VectorMP1" NonCRC32="True"/>
+            <Value Name="ShaftScale"/>
+        </Element>
+        <Element>
             <Key ID="0xBB3C2629" Type="float"/>
             <Value Name="BallForwardBrakingAccelAir"/>
         </Element>
@@ -33987,7 +34447,7 @@
         </Element>
         <Element>
             <Key ID="0xBB7977B9" Type="DamageInfo"/>
-            <Value Name="DamageInfo"/>
+            <Value Name="HandSwatDamage"/>
         </Element>
         <Element>
             <Key ID="0xBB8DADB4" Type="sound"/>
@@ -34151,7 +34611,7 @@
         </Element>
         <Element>
             <Key ID="0xBC2F8F30" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="TauntFirstTimeChance"/>
         </Element>
         <Element>
             <Key ID="0xBC3A7FD1" Type="float"/>
@@ -34274,6 +34734,10 @@
             <Value Name="Unknown"/>
         </Element>
         <Element>
+            <Key ID="0xBCE29CB3" Type="asset" NonCRC32="True"/>
+            <Value Name="GUID 1"/>
+        </Element>
+        <Element>
             <Key ID="0xBCE8171C" Type="RevolutionControl"/>
             <Value Name="Core_BeatLeft"/>
         </Element>
@@ -34344,6 +34808,10 @@
         <Element>
             <Key ID="0xBD71AD8B" Type="bool"/>
             <Value Name="IdleAtStart"/>
+        </Element>
+        <Element>
+            <Key ID="0xBD71E2F2" Type="bool" NonCRC32="True"/>
+            <Value Name="Unk Bool 1"/>
         </Element>
         <Element>
             <Key ID="0xBD735F69" Type="float"/>
@@ -34495,7 +34963,7 @@
         </Element>
         <Element>
             <Key ID="0xBE36E228" Type="asset"/>
-            <Value Name="ELSC"/>
+            <Value Name="BiostaticAttackEffect"/>
         </Element>
         <Element>
             <Key ID="0xBE3B8E93" Type="float"/>
@@ -34555,7 +35023,11 @@
         </Element>
         <Element>
             <Key ID="0xBE833F97" Type="bool"/>
-            <Value Name="Unknown"/>
+            <Value Name="ConversationInterruptsFidget"/>
+        </Element>
+        <Element>
+            <Key ID="0xBE855B91" Type="int" NonCRC32="True"/>
+            <Value Name="PhazonType"/>
         </Element>
         <Element>
             <Key ID="0xBE909E83" Type="Color"/>
@@ -34703,7 +35175,7 @@
         </Element>
         <Element>
             <Key ID="0xBF4F8D8C" Type="asset"/>
-            <Value Name="TXTR"/>
+            <Value Name="BelowBeamVisorBlowOutTexture"/>
         </Element>
         <Element>
             <Key ID="0xBF583BF2" Type="int"/>
@@ -35014,6 +35486,10 @@
             <Value Name="PlatformTime"/>
         </Element>
         <Element>
+            <Key ID="0xC129C99A" Type="float" NonCRC32="True"/>
+            <Value Name="ChorusPeriod"/>
+        </Element>
+        <Element>
             <Key ID="0xC12CBAB9" Type="Color"/>
             <Value Name="ScanDotColor"/>
         </Element>
@@ -35234,6 +35710,10 @@
             <Value Name="CrouchInput"/>
         </Element>
         <Element>
+            <Key ID="0xC2536679" Type="VectorMP1" NonCRC32="True"/>
+            <Value Name="PlayerScale"/>
+        </Element>
+        <Element>
             <Key ID="0xC25DC1B8" Type="float"/>
             <Value Name="ImpulseDuration"/>
         </Element>
@@ -35339,7 +35819,7 @@
         </Element>
         <Element>
             <Key ID="0xC2F2B95C" Type="int"/>
-            <Value Name="Unknown"/>
+            <Value Name="MinGravitonPulses"/>
         </Element>
         <Element>
             <Key ID="0xC2FFF029" Type="DamageInfo"/>
@@ -35407,7 +35887,7 @@
         </Element>
         <Element>
             <Key ID="0xC34BFFCA" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="MinTimeBetweenRoars"/>
         </Element>
         <Element>
             <Key ID="0xC3544D67" Type="float"/>
@@ -35839,7 +36319,7 @@
         </Element>
         <Element>
             <Key ID="0xC5A02C2C" Type="bool"/>
-            <Value Name="Unknown"/>
+            <Value Name="LoiterPointMustBeOnScreen"/>
         </Element>
         <Element>
             <Key ID="0xC5A31FC4" Type="VolcanoBossHandSlamAttackData"/>
@@ -36050,6 +36530,10 @@
             <Value Name="UseAnimation"/>
         </Element>
         <Element>
+            <Key ID="0xC6AD2FCF" Type="float" NonCRC32="True"/>
+            <Value Name="TimeIn"/>
+        </Element>
+        <Element>
             <Key ID="0xC6AF2FD0" Type="float"/>
             <Value Name="Unknown"/>
         </Element>
@@ -36223,7 +36707,7 @@
         </Element>
         <Element>
             <Key ID="0xC758F52E" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="RushTimerStage2"/>
         </Element>
         <Element>
             <Key ID="0xC75998AA" Type="float"/>
@@ -36270,6 +36754,10 @@
             <Value Name="ChewDamageOnSpitOutDelayTime"/>
         </Element>
         <Element>
+            <Key ID="0xC79794EE" Type="PlayerItem" NonCRC32="True"/>
+            <Value Name="Item"/>
+        </Element>
+        <Element>
             <Key ID="0xC79AA0C6" Type="FramingRules"/>
             <Value Name="FramingRules"/>
         </Element>
@@ -36296,6 +36784,10 @@
         <Element>
             <Key ID="0xC7B1DD81" Type="ShipDecalSwapPair"/>
             <Value Name="WiiPlay"/>
+        </Element>
+        <Element>
+            <Key ID="0xC7B23A2C" Type="bool" NonCRC32="True"/>
+            <Value Name="Unk Bool 7"/>
         </Element>
         <Element>
             <Key ID="0xC7B46B16" Type="CollisionContactData"/>
@@ -36456,6 +36948,10 @@
         <Element>
             <Key ID="0xC8B7DBD5" Type="asset"/>
             <Value Name="AddDrop"/>
+        </Element>
+        <Element>
+            <Key ID="0xC8BA5DC9" Type="bool" NonCRC32="True"/>
+            <Value Name="Unk Bool 6"/>
         </Element>
         <Element>
             <Key ID="0xC8CD5CDC" Type="int"/>
@@ -36626,12 +37122,20 @@
             <Value Name="DamageInfo"/>
         </Element>
         <Element>
+            <Key ID="0xC977B3EC" Type="float" NonCRC32="True"/>
+            <Value Name="RevStdTime"/>
+        </Element>
+        <Element>
             <Key ID="0xC97F5ADC" Type="float"/>
             <Value Name="StripeScale"/>
         </Element>
         <Element>
             <Key ID="0xC982754E" Type="float"/>
             <Value Name="FreeLookDampenFactor"/>
+        </Element>
+        <Element>
+            <Key ID="0xC988C651" Type="bool" NonCRC32="True"/>
+            <Value Name="Chorus"/>
         </Element>
         <Element>
             <Key ID="0xC98AC215" Type="bool"/>
@@ -36670,8 +37174,8 @@
             <Value Name="EmitQuarterBeats"/>
         </Element>
         <Element>
-            <Key ID="0xC9D225C7" Type="UnknownStruct22"/>
-            <Value Name="UnknownStruct22"/>
+            <Key ID="0xC9D225C7" Type="RicketyBarrelCannonData"/>
+            <Value Name="RicketyBarrelData"/>
         </Element>
         <Element>
             <Key ID="0xC9D374D2" Type="float"/>
@@ -37111,7 +37615,7 @@
         </Element>
         <Element>
             <Key ID="0xCC689024" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="ExcitableSpeed"/>
         </Element>
         <Element>
             <Key ID="0xCC70E91C" Type="asset"/>
@@ -37271,7 +37775,7 @@
         </Element>
         <Element>
             <Key ID="0xCD4EDCA2" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="MinTimeBetweenAttacksMissingOrb"/>
         </Element>
         <Element>
             <Key ID="0xCD4EE9FC" Type="float"/>
@@ -37523,7 +38027,7 @@
         </Element>
         <Element>
             <Key ID="0xCE7C9D8D" Type="Color"/>
-            <Value Name="Unknown"/>
+            <Value Name="NormalContinuousDamagePulseColor"/>
         </Element>
         <Element>
             <Key ID="0xCE92BE94" Type="RevolutionControl"/>
@@ -37982,6 +38486,10 @@
             <Value Name="Unknown"/>
         </Element>
         <Element>
+            <Key ID="0xD0ECC8EA" Type="bool" NonCRC32="True"/>
+            <Value Name="AutoStart"/>
+        </Element>
+        <Element>
             <Key ID="0xD0ED78B3" Type="characteranimation"/>
             <Value Name="LeftFacingAnimation"/>
         </Element>
@@ -38059,7 +38567,7 @@
         </Element>
         <Element>
             <Key ID="0xD16B54F9" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="Stage2SpeedupPercent"/>
         </Element>
         <Element>
             <Key ID="0xD16EECFB" Type="DarkSamusStage"/>
@@ -38354,6 +38862,10 @@
             <Value Name="HoldLocator"/>
         </Element>
         <Element>
+            <Key ID="0xD2BB5BC6" Type="float" NonCRC32="True"/>
+            <Value Name="y"/>
+        </Element>
+        <Element>
             <Key ID="0xD2BE3AF7" Type="asset"/>
             <Value Name="Sound_ElectricityHitsWall"/>
         </Element>
@@ -38407,7 +38919,7 @@
         </Element>
         <Element>
             <Key ID="0xD2EE80B9" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="PlayerExplosionProximity"/>
         </Element>
         <Element>
             <Key ID="0xD2F678EB" Type="Color"/>
@@ -38547,7 +39059,7 @@
         </Element>
         <Element>
             <Key ID="0xD398DAC2" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="PercentagePerStage"/>
         </Element>
         <Element>
             <Key ID="0xD39CDAD5" Type="int"/>
@@ -38663,7 +39175,7 @@
         </Element>
         <Element>
             <Key ID="0xD42BBA88" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="Stage3UpperHealth"/>
         </Element>
         <Element>
             <Key ID="0xD42FA1C1" Type="float"/>
@@ -38734,6 +39246,10 @@
             <Value Name="ProjectileInterval"/>
         </Element>
         <Element>
+            <Key ID="0xD49A517F" Type="asset" NonCRC32="True"/>
+            <Value Name="World"/>
+        </Element>
+        <Element>
             <Key ID="0xD49BEC5A" Type="float"/>
             <Value Name="DeathWithdrawAnimSpeed"/>
         </Element>
@@ -38750,6 +39266,10 @@
             <Value Name="MovementFrictionNormal"/>
         </Element>
         <Element>
+            <Key ID="0xD4A35549" Type="int" NonCRC32="True"/>
+            <Value Name="DelayR"/>
+        </Element>
+        <Element>
             <Key ID="0xD4A6A08D" Type="string"/>
             <Value Name="RTriggerIn"/>
         </Element>
@@ -38759,7 +39279,7 @@
         </Element>
         <Element>
             <Key ID="0xD4B4AD93" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="NormalGridMinY"/>
         </Element>
         <Element>
             <Key ID="0xD4B4B3D2" Type="enum"/>
@@ -38767,7 +39287,7 @@
         </Element>
         <Element>
             <Key ID="0xD4C6CC95" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="MaxDistFromSpline"/>
         </Element>
         <Element>
             <Key ID="0xD4C88DD1" Type="asset"/>
@@ -38823,7 +39343,7 @@
         </Element>
         <Element>
             <Key ID="0xD50D757D" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="ExcitableRadius"/>
         </Element>
         <Element>
             <Key ID="0xD5110050" Type="DamagedBehaviorData"/>
@@ -38999,7 +39519,7 @@
         </Element>
         <Element>
             <Key ID="0xD62263AF" Type="bool"/>
-            <Value Name="Unknown"/>
+            <Value Name="AlwaysUseTypewriterEffect"/>
         </Element>
         <Element>
             <Key ID="0xD626B1D8" Type="bool"/>
@@ -39075,7 +39595,7 @@
         </Element>
         <Element>
             <Key ID="0xD6C8EAC2" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="MaxDistanceFromPointPathFinding"/>
         </Element>
         <Element>
             <Key ID="0xD6CC62CB" Type="SeedBoss2BotSwarmData"/>
@@ -39084,6 +39604,10 @@
         <Element>
             <Key ID="0xD6E82200" Type="asset"/>
             <Value Name="Splash_Big"/>
+        </Element>
+        <Element>
+            <Key ID="0xD6F0C0F0" Type="pooledstring" NonCRC32="True"/>
+            <Value Name="str1"/>
         </Element>
         <Element>
             <Key ID="0xD6F71BB3" Type="int"/>
@@ -39198,6 +39722,10 @@
             <Value Name="BuriedVulnerability"/>
         </Element>
         <Element>
+            <Key ID="0xD786D118" Type="asset" NonCRC32="True"/>
+            <Value Name="GUID 1"/>
+        </Element>
+        <Element>
             <Key ID="0xD78A4B1F" Type="RetronomeMessageAnimationList"/>
             <Value Name="Animations"/>
         </Element>
@@ -39247,7 +39775,7 @@
         </Element>
         <Element>
             <Key ID="0xD7C5C618" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="MinChaseTimeToTaunt"/>
         </Element>
         <Element>
             <Key ID="0xD7C6638E" Type="ShipDecalSwapPair"/>
@@ -39263,7 +39791,7 @@
         </Element>
         <Element>
             <Key ID="0xD7D24BFA" Type="int"/>
-            <Value Name="Unknown"/>
+            <Value Name="OrbChargeLoops"/>
         </Element>
         <Element>
             <Key ID="0xD7D2B3DE" Type="float"/>
@@ -39910,6 +40438,10 @@
             <Value Name="Unknown"/>
         </Element>
         <Element>
+            <Key ID="0xDB9CAEEF" Type="int" NonCRC32="True"/>
+            <Value Name="InitialValue"/>
+        </Element>
+        <Element>
             <Key ID="0xDBAFBA23" Type="asset"/>
             <Value Name="BeatUpFinalSound"/>
         </Element>
@@ -39988,6 +40520,10 @@
         <Element>
             <Key ID="0xDC30CB20" Type="int"/>
             <Value Name="Unknown"/>
+        </Element>
+        <Element>
+            <Key ID="0xDC35E803" Type="float" NonCRC32="True"/>
+            <Value Name="UnkFloat3"/>
         </Element>
         <Element>
             <Key ID="0xDC36E745" Type="float"/>
@@ -40099,7 +40635,7 @@
         </Element>
         <Element>
             <Key ID="0xDCDDEBC0" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="TauntAfterSuccessfulEnragedAttackChance"/>
         </Element>
         <Element>
             <Key ID="0xDCE1A940" Type="asset"/>
@@ -40127,7 +40663,7 @@
         </Element>
         <Element>
             <Key ID="0xDCFA472A" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="SwoopDistanceWithTarget"/>
         </Element>
         <Element>
             <Key ID="0xDD042FE0" Type="DarkSamusData"/>
@@ -40286,6 +40822,10 @@
             <Value Name="ItemMenu"/>
         </Element>
         <Element>
+            <Key ID="0xDE03B5B3" Type="float" NonCRC32="True"/>
+            <Value Name="WorldLightingLevel"/>
+        </Element>
+        <Element>
             <Key ID="0xDE054447" Type="float"/>
             <Value Name="EnvMapSize"/>
         </Element>
@@ -40315,7 +40855,7 @@
         </Element>
         <Element>
             <Key ID="0xDE38F04E" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="AnalogFudgeFactor"/>
         </Element>
         <Element>
             <Key ID="0xDE3E40A3" Type="choice"/>
@@ -40340,6 +40880,10 @@
         <Element>
             <Key ID="0xDE513312" Type="float"/>
             <Value Name="ColorPercent"/>
+        </Element>
+        <Element>
+            <Key ID="0xDE5135DD" Type="float" NonCRC32="True"/>
+            <Value Name="Unk Float 4"/>
         </Element>
         <Element>
             <Key ID="0xDE56521D" Type="bool"/>
@@ -40435,7 +40979,7 @@
         </Element>
         <Element>
             <Key ID="0xDEE1A2C2" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="ApproachDist2D"/>
         </Element>
         <Element>
             <Key ID="0xDEE65317" Type="float"/>
@@ -40515,7 +41059,7 @@
         </Element>
         <Element>
             <Key ID="0xDF6A1706" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="DesiredDistanceFromPlayer"/>
         </Element>
         <Element>
             <Key ID="0xDF6DA1A2" Type="asset"/>
@@ -40742,6 +41286,10 @@
             <Value Name="CanConverseHere"/>
         </Element>
         <Element>
+            <Key ID="0xE09B6833" Type="int" NonCRC32="True"/>
+            <Value Name="ItemType"/>
+        </Element>
+        <Element>
             <Key ID="0xE0ADE786" Type="float"/>
             <Value Name="MinAttackForward"/>
         </Element>
@@ -40959,7 +41507,7 @@
         </Element>
         <Element>
             <Key ID="0xE1F030D5" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="BiostaticAttackRange"/>
         </Element>
         <Element>
             <Key ID="0xE1FAC41A" Type="int"/>
@@ -40967,7 +41515,7 @@
         </Element>
         <Element>
             <Key ID="0xE1FCA71B" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="UnderwaterFogNoGravSuitFactor"/>
         </Element>
         <Element>
             <Key ID="0xE1FEFD3C" Type="bool"/>
@@ -41098,6 +41646,10 @@
             <Value Name="NormalMovementParameters"/>
         </Element>
         <Element>
+            <Key ID="0xE2A07D8E" Type="asset" NonCRC32="True"/>
+            <Value Name="GUID 2"/>
+        </Element>
+        <Element>
             <Key ID="0xE2A0B6F1" Type="float"/>
             <Value Name="CameraBobExtentX"/>
         </Element>
@@ -41107,7 +41659,7 @@
         </Element>
         <Element>
             <Key ID="0xE2A6A5C0" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="AngryGridMaxY"/>
         </Element>
         <Element>
             <Key ID="0xE2ACF76E" Type="GrappleBlock"/>
@@ -41262,8 +41814,12 @@
             <Value Name="JettisonLineScaleSpeed"/>
         </Element>
         <Element>
+            <Key ID="0xE364C93A" Type="float" NonCRC32="True"/>
+            <Value Name="A"/>
+        </Element>
+        <Element>
             <Key ID="0xE36C178F" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="ShardstormRangeMax"/>
         </Element>
         <Element>
             <Key ID="0xE36E20A7" Type="asset"/>
@@ -41340,6 +41896,10 @@
         <Element>
             <Key ID="0xE3A63100" Type="asset"/>
             <Value Name="RollingSound2"/>
+        </Element>
+        <Element>
+            <Key ID="0xE3BA5EF6" Type="float" NonCRC32="True"/>
+            <Value Name="RevHiCrosstalk"/>
         </Element>
         <Element>
             <Key ID="0xE3C3DE5E" Type="asset"/>
@@ -41566,6 +42126,10 @@
             <Value Name="PhazonHyperModeVulnerableBackgroundColorPhaaze"/>
         </Element>
         <Element>
+            <Key ID="0xE50D083C" Type="ScannableMP1" NonCRC32="True"/>
+            <Value Name="Scannable"/>
+        </Element>
+        <Element>
             <Key ID="0xE50D8DD2" Type="float"/>
             <Value Name="MaxTimeBetweenShots"/>
         </Element>
@@ -41583,7 +42147,7 @@
         </Element>
         <Element>
             <Key ID="0xE527CDE8" Type="bool"/>
-            <Value Name="Unknown"/>
+            <Value Name="NoBreakDodging"/>
         </Element>
         <Element>
             <Key ID="0xE5280E7C" Type="float"/>
@@ -41591,7 +42155,7 @@
         </Element>
         <Element>
             <Key ID="0xE54DE3E1" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="TimeToSpitOutMorphball"/>
         </Element>
         <Element>
             <Key ID="0xE550FCBD" Type="Color"/>
@@ -41651,7 +42215,7 @@
         </Element>
         <Element>
             <Key ID="0xE5839374" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="HunkerDownTimeMin"/>
         </Element>
         <Element>
             <Key ID="0xE585F166" Type="float"/>
@@ -41727,7 +42291,7 @@
         </Element>
         <Element>
             <Key ID="0xE5C90A08" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="HealthReplenishThreshold4"/>
         </Element>
         <Element>
             <Key ID="0xE5D4D300" Type="int"/>
@@ -41819,7 +42383,7 @@
         </Element>
         <Element>
             <Key ID="0xE677AF2C" Type="FriendlyData"/>
-            <Value Name="FriendlyData"/>
+            <Value Name="TaskFollowerInfo"/>
         </Element>
         <Element>
             <Key ID="0xE678EBCF" Type="float"/>
@@ -41867,7 +42431,7 @@
         </Element>
         <Element>
             <Key ID="0xE6B57A25" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="EffectGenerationDist"/>
         </Element>
         <Element>
             <Key ID="0xE6BACDE5" Type="WeaponVulnerability"/>
@@ -41974,6 +42538,10 @@
             <Value Name="CollideWithAiBlock"/>
         </Element>
         <Element>
+            <Key ID="0xE73CC9CF" Type="bool" NonCRC32="True"/>
+            <Value Name="Unk Bool 1"/>
+        </Element>
+        <Element>
             <Key ID="0xE73F123D" Type="bool"/>
             <Value Name="OrbitOffsetLocal"/>
         </Element>
@@ -42027,7 +42595,7 @@
         </Element>
         <Element>
             <Key ID="0xE79A390F" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="AccelerationTowardSpline"/>
         </Element>
         <Element>
             <Key ID="0xE79ECFD4" Type="DamageInfo"/>
@@ -42283,7 +42851,7 @@
         </Element>
         <Element>
             <Key ID="0xE8C00BB1" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="OneTimeFlipSwitchDamage"/>
         </Element>
         <Element>
             <Key ID="0xE8C06D7E" Type="float"/>
@@ -42427,7 +42995,7 @@
         </Element>
         <Element>
             <Key ID="0xE978BCF7" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="CantReachPlayerTime"/>
         </Element>
         <Element>
             <Key ID="0xE97E5BA3" Type="Color"/>
@@ -42607,6 +43175,10 @@
         </Element>
         <Element>
             <Key ID="0xEA46B664" Type="string"/>
+            <Value Name="Unknown"/>
+        </Element>
+        <Element>
+            <Key ID="0xEA46B664" Type="scriptcode"/>
             <Value Name="Unknown"/>
         </Element>
         <Element>
@@ -42799,7 +43371,7 @@
         </Element>
         <Element>
             <Key ID="0xEB8C4444" Type="int"/>
-            <Value Name="Unknown"/>
+            <Value Name="MaxGravitonPulses"/>
         </Element>
         <Element>
             <Key ID="0xEB903473" Type="float"/>
@@ -42807,7 +43379,7 @@
         </Element>
         <Element>
             <Key ID="0xEB9A9949" Type="asset"/>
-            <Value Name="CAUD"/>
+            <Value Name="Sound_Coalesce"/>
         </Element>
         <Element>
             <Key ID="0xEB9F334C" Type="bool"/>
@@ -42955,7 +43527,7 @@
         </Element>
         <Element>
             <Key ID="0xEC56E80D" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="BounceVelocityMultiple"/>
         </Element>
         <Element>
             <Key ID="0xEC689E56" Type="VerticalFlightBehaviorData"/>
@@ -43211,7 +43783,7 @@
         </Element>
         <Element>
             <Key ID="0xED8C4058" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="UpAdditiveOutOfTime"/>
         </Element>
         <Element>
             <Key ID="0xED8F36CF" Type="DamageVulnerability"/>
@@ -43367,7 +43939,7 @@
         </Element>
         <Element>
             <Key ID="0xEE492513" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="BerserkAttackSpeedModifier"/>
         </Element>
         <Element>
             <Key ID="0xEE4C1F4B" Type="float"/>
@@ -43395,7 +43967,7 @@
         </Element>
         <Element>
             <Key ID="0xEE69B993" Type="int"/>
-            <Value Name="Unknown"/>
+            <Value Name="BoostTowardsCoverPointInterval"/>
         </Element>
         <Element>
             <Key ID="0xEE6B6F47" Type="float"/>
@@ -43490,6 +44062,10 @@
             <Value Name="Sound_Splash_Small"/>
         </Element>
         <Element>
+            <Key ID="0xEEFC68E9" Type="float" NonCRC32="True"/>
+            <Value Name="CharsPerSecond"/>
+        </Element>
+        <Element>
             <Key ID="0xEF19BA33" Type="float"/>
             <Value Name="ViewWanderRollVariation"/>
         </Element>
@@ -43567,7 +44143,11 @@
         </Element>
         <Element>
             <Key ID="0xEF5C94E9" Type="array"/>
-            <Value Name="Sequence Connections"/>
+            <Value Name="Timeline"/>
+        </Element>
+        <Element>
+            <Key ID="0xEF5C94E9" Type="timeline"/>
+            <Value Name="Timeline"/>
         </Element>
         <Element>
             <Key ID="0xEF6D8C96" Type="float"/>
@@ -43592,6 +44172,10 @@
         <Element>
             <Key ID="0xEF90F09D" Type="Vector"/>
             <Value Name="PositionOffset"/>
+        </Element>
+        <Element>
+            <Key ID="0xEF930F2B" Type="float" NonCRC32="True"/>
+            <Value Name="Fade Length"/>
         </Element>
         <Element>
             <Key ID="0xEFA0624E" Type="bool"/>
@@ -44023,11 +44607,11 @@
         </Element>
         <Element>
             <Key ID="0xF1C2D224" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="CatapultForce"/>
         </Element>
         <Element>
             <Key ID="0xF1C71061" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="MissileFreezeChanceStage2"/>
         </Element>
         <Element>
             <Key ID="0xF1C823A6" Type="bool"/>
@@ -44080,6 +44664,10 @@
         <Element>
             <Key ID="0xF20BA524" Type="float"/>
             <Value Name="BallCameraChaseDistance"/>
+        </Element>
+        <Element>
+            <Key ID="0xF2165C6E" Type="bool" NonCRC32="True"/>
+            <Value Name="Unk Bool 2"/>
         </Element>
         <Element>
             <Key ID="0xF223AA76" Type="IngSpaceJumpGuardianStruct"/>
@@ -44283,7 +44871,7 @@
         </Element>
         <Element>
             <Key ID="0xF37267EF" Type="bool"/>
-            <Value Name="Unknown"/>
+            <Value Name="AllowWarpJumpBehavior"/>
         </Element>
         <Element>
             <Key ID="0xF37F8DEB" Type="Color"/>
@@ -44383,7 +44971,7 @@
         </Element>
         <Element>
             <Key ID="0xF3EA94DC" Type="DamageVulnerability"/>
-            <Value Name="DamageVulnerability"/>
+            <Value Name="NovaOneShotKillVulnerability"/>
         </Element>
         <Element>
             <Key ID="0xF3EC8748" Type="float"/>
@@ -44428,6 +45016,10 @@
         <Element>
             <Key ID="0xF41A57E6" Type="float"/>
             <Value Name="KillThreshold"/>
+        </Element>
+        <Element>
+            <Key ID="0xF429B4D0" Type="int" NonCRC32="True"/>
+            <Value Name="Unk Int 1"/>
         </Element>
         <Element>
             <Key ID="0xF4379CF4" Type="Color"/>
@@ -44503,7 +45095,7 @@
         </Element>
         <Element>
             <Key ID="0xF4A8E8EA" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="HudDamageLightAngleAttenuationQuadratic"/>
         </Element>
         <Element>
             <Key ID="0xF4AC7CAA" Type="enum"/>
@@ -44523,7 +45115,7 @@
         </Element>
         <Element>
             <Key ID="0xF4B9C6C3" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="Stage4UpperHealth"/>
         </Element>
         <Element>
             <Key ID="0xF4BF6637" Type="enum"/>
@@ -44687,7 +45279,7 @@
         </Element>
         <Element>
             <Key ID="0xF55924DA" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="LightFlyer1CircleBreakDamage"/>
         </Element>
         <Element>
             <Key ID="0xF55A1548" Type="ShockWaveInfo"/>
@@ -44735,7 +45327,7 @@
         </Element>
         <Element>
             <Key ID="0xF586836F" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="MissileFreezeTimerStage1"/>
         </Element>
         <Element>
             <Key ID="0xF58A3F18" Type="MultiKeyframeAnim"/>
@@ -44934,6 +45526,10 @@
             <Value Name="CloudAlphaTarget"/>
         </Element>
         <Element>
+            <Key ID="0xF66E735D" Type="float" NonCRC32="True"/>
+            <Value Name="XRayFogDistance"/>
+        </Element>
+        <Element>
             <Key ID="0xF67D89B1" Type="float"/>
             <Value Name="HungryPhaseOutChanceReduction"/>
         </Element>
@@ -44971,7 +45567,7 @@
         </Element>
         <Element>
             <Key ID="0xF6B3C17F" Type="bool"/>
-            <Value Name="Unknown"/>
+            <Value Name="OverrideGrappleEffectColors"/>
         </Element>
         <Element>
             <Key ID="0xF6B9A631" Type="float"/>
@@ -44992,6 +45588,10 @@
         <Element>
             <Key ID="0xF6C87BF5" Type="RevolutionControl"/>
             <Value Name="ShipFire"/>
+        </Element>
+        <Element>
+            <Key ID="0xF6CB8ABD" Type="int" NonCRC32="True"/>
+            <Value Name="VolumeScale"/>
         </Element>
         <Element>
             <Key ID="0xF6E66110" Type="SeedBoss1Data"/>
@@ -45383,7 +45983,7 @@
         </Element>
         <Element>
             <Key ID="0xF8CC3AB0" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="HealthReplenishThreshold3"/>
         </Element>
         <Element>
             <Key ID="0xF8CFA987" Type="ShipDecalSwapPair"/>
@@ -45535,7 +46135,7 @@
         </Element>
         <Element>
             <Key ID="0xF9B082B0" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="MaxTimeBetweenAttacksMissingOrb"/>
         </Element>
         <Element>
             <Key ID="0xF9B150FC" Type="PlayerCling2Data"/>
@@ -45659,7 +46259,7 @@
         </Element>
         <Element>
             <Key ID="0xFA4A836C" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="NormalContinuousDamagePulseScalar"/>
         </Element>
         <Element>
             <Key ID="0xFA4AE412" Type="float"/>
@@ -45826,6 +46426,10 @@
             <Value Name="Suck"/>
         </Element>
         <Element>
+            <Key ID="0xFB2A2CF0" Type="float" NonCRC32="True"/>
+            <Value Name="StartTime"/>
+        </Element>
+        <Element>
             <Key ID="0xFB2DDFAD" Type="FlyerMovementMode"/>
             <Value Name="Grappled"/>
         </Element>
@@ -45863,7 +46467,7 @@
         </Element>
         <Element>
             <Key ID="0xFB5C81A9" Type="bool"/>
-            <Value Name="NullAnalogScales?"/>
+            <Value Name="RecenterFreeLookOnlyOnMove"/>
         </Element>
         <Element>
             <Key ID="0xFB5CF531" Type="float"/>
@@ -45895,7 +46499,7 @@
         </Element>
         <Element>
             <Key ID="0xFB72F91E" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="BiostaticAttackTime"/>
         </Element>
         <Element>
             <Key ID="0xFB7A7ABB" Type="bool"/>
@@ -45911,7 +46515,7 @@
         </Element>
         <Element>
             <Key ID="0xFB909BC3" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="RecenterFreeLookSpeed"/>
         </Element>
         <Element>
             <Key ID="0xFB9117C0" Type="spline"/>
@@ -45971,11 +46575,15 @@
         </Element>
         <Element>
             <Key ID="0xFBCE966A" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="UnderwaterFogGravSuitDist"/>
         </Element>
         <Element>
             <Key ID="0xFBD0FA9B" Type="spline"/>
             <Value Name="HypermodeDecoFadeInControl"/>
+        </Element>
+        <Element>
+            <Key ID="0xFBD4098F" Type="float" NonCRC32="True"/>
+            <Value Name="RevHiColoration"/>
         </Element>
         <Element>
             <Key ID="0xFBD9FB93" Type="float"/>
@@ -46198,6 +46806,10 @@
             <Value Name="DarkBeamAmmo"/>
         </Element>
         <Element>
+            <Key ID="0xFCF349D2" Type="float" NonCRC32="True"/>
+            <Value Name="Drop Rate"/>
+        </Element>
+        <Element>
             <Key ID="0xFCF4AAB0" Type="float"/>
             <Value Name="Damping"/>
         </Element>
@@ -46236,6 +46848,10 @@
         <Element>
             <Key ID="0xFD27ED67" Type="SeedBoss3Data"/>
             <Value Name="SeedBoss3Data"/>
+        </Element>
+        <Element>
+            <Key ID="0xFD2C3B59" Type="float" NonCRC32="True"/>
+            <Value Name="EnvFxDensity"/>
         </Element>
         <Element>
             <Key ID="0xFD32E2D8" Type="float"/>
@@ -46280,6 +46896,10 @@
         <Element>
             <Key ID="0xFD62CC85" Type="OceanBridgeModelSelect"/>
             <Value Name="PlankModel9"/>
+        </Element>
+        <Element>
+            <Key ID="0xFD6B8F6A" Type="float" NonCRC32="True"/>
+            <Value Name="ChorusVariation"/>
         </Element>
         <Element>
             <Key ID="0xFD6D2B52" Type="PuddleControlData"/>
@@ -46367,7 +46987,7 @@
         </Element>
         <Element>
             <Key ID="0xFE138B07" Type="DamageInfo"/>
-            <Value Name="DamageInfo"/>
+            <Value Name="BiostaticImpactDamage"/>
         </Element>
         <Element>
             <Key ID="0xFE16F98D" Type="choice"/>
@@ -46399,7 +47019,7 @@
         </Element>
         <Element>
             <Key ID="0xFE3BC8F7" Type="bool"/>
-            <Value Name="Unknown"/>
+            <Value Name="IsFreezable"/>
         </Element>
         <Element>
             <Key ID="0xFE3E7BBF" Type="sound"/>
@@ -46524,6 +47144,10 @@
         <Element>
             <Key ID="0xFEA6BCE9" Type="float"/>
             <Value Name="MaxHyperModeTime"/>
+        </Element>
+        <Element>
+            <Key ID="0xFEAC06D0" Type="float" NonCRC32="True"/>
+            <Value Name="EnvFxOpacity"/>
         </Element>
         <Element>
             <Key ID="0xFEB67317" Type="sound"/>
@@ -46744,6 +47368,10 @@
         <Element>
             <Key ID="0xFFE26F5C" Type="float"/>
             <Value Name="Viscosity"/>
+        </Element>
+        <Element>
+            <Key ID="0xFFE3F5DF" Type="float" NonCRC32="True"/>
+            <Value Name="RevStdDamping"/>
         </Element>
         <Element>
             <Key ID="0xFFE83B77" Type="asset"/>
