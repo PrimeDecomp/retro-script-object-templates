@@ -1,8 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <ScriptObject ArchiveVer="4" Game="PrimeRemastered">
-    <Properties Type="Struct" Incomplete="true">
+    <Properties Type="Struct">
         <Name>RippleMP1</Name>
         <SubProperties>
+            <Element Type="Float" ID="0xed1c72f6">
+                <DefaultValue>-0.1</DefaultValue>
+            </Element>
         </SubProperties>
     </Properties>
 </ScriptObject>
