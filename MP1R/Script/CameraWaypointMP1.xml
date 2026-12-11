@@ -1,8 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <ScriptObject ArchiveVer="4" Game="PrimeRemastered">
-    <Properties Type="Struct" Incomplete="true">
+    <Properties Type="Struct">
         <Name>CameraWaypointMP1</Name>
         <SubProperties>
+            <Element Type="Float" ID="0x3b77d152">
+                <DefaultValue>60</DefaultValue>
+            </Element>
+            <Element Type="Int" ID="0xbcd6b78f">
+                <DefaultValue>0</DefaultValue>
+            </Element>
         </SubProperties>
     </Properties>
 </ScriptObject>
