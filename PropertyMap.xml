@@ -10850,6 +10850,10 @@
             <Value Name="Unknown"/>
         </Element>
         <Element>
+            <Key ID="0x3B77D152" Type="float" NonCRC32="True"/>
+            <Value Name="FieldOfView"/>
+        </Element>
+        <Element>
             <Key ID="0x3B83DD31" Type="asset"/>
             <Value Name="AreaName"/>
         </Element>
