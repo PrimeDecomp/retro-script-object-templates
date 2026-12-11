@@ -4434,6 +4434,10 @@
             <Value Name="EchoInformation"/>
         </Element>
         <Element>
+            <Key ID="0x1939321B" Type="float" NonCRC32="True"/>
+            <Value Name="Pause"/>
+        </Element>
+        <Element>
             <Key ID="0x193C048F" Type="float"/>
             <Value Name="LookAroundTurnTime"/>
         </Element>
@@ -7688,6 +7692,10 @@
         <Element>
             <Key ID="0x2A604A3D" Type="TDamageInfo"/>
             <Value Name="Charge_Bomb"/>
+        </Element>
+        <Element>
+            <Key ID="0x2A680CB0" Type="int" NonCRC32="True"/>
+            <Value Name="PatternFit"/>
         </Element>
         <Element>
             <Key ID="0x2A7073CE" Type="float"/>
@@ -14404,6 +14412,10 @@
         <Element>
             <Key ID="0x4DA90D36" Type="int"/>
             <Value Name="RotationSoundVolume"/>
+        </Element>
+        <Element>
+            <Key ID="0x4DAB4FAA" Type="float" NonCRC32="True"/>
+            <Value Name="Speed"/>
         </Element>
         <Element>
             <Key ID="0x4DAB695E" Type="RevolutionControl"/>
@@ -21514,6 +21526,10 @@
             <Value Name="AnimatedAppear"/>
         </Element>
         <Element>
+            <Key ID="0x75B6EA84" Type="int" NonCRC32="True"/>
+            <Value Name="Behavior"/>
+        </Element>
+        <Element>
             <Key ID="0x75CDC913" Type="Color"/>
             <Value Name="HackedHighlightedColor"/>
         </Element>
@@ -22984,6 +23000,10 @@
         <Element>
             <Key ID="0x7D1C9685" Type="int"/>
             <Value Name="TranslatorUpgrade"/>
+        </Element>
+        <Element>
+            <Key ID="0x7D1D682F" Type="int" NonCRC32="True"/>
+            <Value Name="PatternTranslate"/>
         </Element>
         <Element>
             <Key ID="0x7D2500D2" Type="Color"/>
@@ -25178,6 +25198,10 @@
             <Value Name="PlayInitialAnim"/>
         </Element>
         <Element>
+            <Key ID="0x8906DF9C" Type="int" NonCRC32="True"/>
+            <Value Name="BehaviourModifiers"/>
+        </Element>
+        <Element>
             <Key ID="0x890D4AE5" Type="float"/>
             <Value Name="BoostBallIncrementalSpeed1"/>
         </Element>
@@ -25964,6 +25988,10 @@
         <Element>
             <Key ID="0x8D6053CB" Type="AudioPlaybackParms"/>
             <Value Name="Sound_EjectSplitter"/>
+        </Element>
+        <Element>
+            <Key ID="0x8D63F7F0" Type="int" NonCRC32="True"/>
+            <Value Name="Animation"/>
         </Element>
         <Element>
             <Key ID="0x8D6FC391" Type="float"/>
@@ -36918,6 +36946,10 @@
             <Value Name="MinimumFireBallInterval"/>
         </Element>
         <Element>
+            <Key ID="0xC885796F" Type="int" NonCRC32="True"/>
+            <Value Name="PatternOrient"/>
+        </Element>
+        <Element>
             <Key ID="0xC885C777" Type="TrainTrackManagerSequenceInstData"/>
             <Value Name="A5"/>
         </Element>
@@ -42380,6 +42412,10 @@
         <Element>
             <Key ID="0xE659C88E" Type="int"/>
             <Value Name="MaxDodgesAfterCloak"/>
+        </Element>
+        <Element>
+            <Key ID="0xE66BE857" Type="int" NonCRC32="True"/>
+            <Value Name="BehaviorOrient"/>
         </Element>
         <Element>
             <Key ID="0xE677AF2C" Type="FriendlyData"/>
