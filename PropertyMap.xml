@@ -2990,6 +2990,10 @@
             <Value Name="SteamBotData"/>
         </Element>
         <Element>
+            <Key ID="0x113B86D5" Type="int" NonCRC32="True"/>
+            <Value Name="FilterType"/>
+        </Element>
+        <Element>
             <Key ID="0x1140D11D" Type="asset"/>
             <Value Name="GrenadeTrailEffect"/>
         </Element>
@@ -7254,6 +7258,10 @@
             <Value Name="BallTransitionResources"/>
         </Element>
         <Element>
+            <Key ID="0x279EE5AE" Type="asset" NonCRC32="True"/>
+            <Value Name="OverlayTexture"/>
+        </Element>
+        <Element>
             <Key ID="0x27A06F6A" Type="float"/>
             <Value Name="MinTimeBetweenBobs"/>
         </Element>
@@ -8768,6 +8776,10 @@
         <Element>
             <Key ID="0x2FD08300" Type="bool"/>
             <Value Name="SpotlightAngleLoops"/>
+        </Element>
+        <Element>
+            <Key ID="0x2FD444C9" Type="int" NonCRC32="True"/>
+            <Value Name="FilterIndex"/>
         </Element>
         <Element>
             <Key ID="0x2FE164C4" Type="float"/>
@@ -24474,6 +24486,10 @@
             <Value Name="Sound_Steam"/>
         </Element>
         <Element>
+            <Key ID="0x84EB4864" Type="float" NonCRC32="True"/>
+            <Value Name="TimeOut"/>
+        </Element>
+        <Element>
             <Key ID="0x84EC4A74" Type="float"/>
             <Value Name="FarClipPlane"/>
         </Element>
@@ -28262,6 +28278,10 @@
             <Value Name="MiniMapViewportPositionY"/>
         </Element>
         <Element>
+            <Key ID="0x9991105C" Type="float" NonCRC32="True"/>
+            <Value Name="TimeIn"/>
+        </Element>
+        <Element>
             <Key ID="0x99911B85" Type="float"/>
             <Value Name="GandraydaToGhor"/>
         </Element>
@@ -29032,6 +29052,10 @@
         <Element>
             <Key ID="0x9E69BCFB" Type="float"/>
             <Value Name="CuringTime"/>
+        </Element>
+        <Element>
+            <Key ID="0x9E7CE3E8" Type="ColorMP1" NonCRC32="True"/>
+            <Value Name="LegacyColor"/>
         </Element>
         <Element>
             <Key ID="0x9E8631F1" Type="InterpolationOrientationType"/>
@@ -35010,6 +35034,10 @@
             <Value Name="DestroyedWingGrowthSound"/>
         </Element>
         <Element>
+            <Key ID="0xBE4390B3" Type="color" NonCRC32="True"/>
+            <Value Name="ColorOverride"/>
+        </Element>
+        <Element>
             <Key ID="0xBE4B34DA" Type="float"/>
             <Value Name="ClawRangeMin"/>
         </Element>
@@ -40570,6 +40598,10 @@
             <Value Name="StunnedSoundFrequency"/>
         </Element>
         <Element>
+            <Key ID="0xDC482A36" Type="int" NonCRC32="True"/>
+            <Value Name="FilterGroup"/>
+        </Element>
+        <Element>
             <Key ID="0xDC4C2A5F" Type="Color"/>
             <Value Name="EchoDamageColor"/>
         </Element>
@@ -40996,6 +41028,10 @@
         <Element>
             <Key ID="0xDEBFBD6E" Type="asset"/>
             <Value Name="Play1PDDSound"/>
+        </Element>
+        <Element>
+            <Key ID="0xDEC83DBC" Type="bool" NonCRC32="True"/>
+            <Value Name="UseColorOverride"/>
         </Element>
         <Element>
             <Key ID="0xDEC999C3" Type="int"/>
@@ -44552,6 +44588,10 @@
         <Element>
             <Key ID="0xF14D911D" Type="asset"/>
             <Value Name="ErrorInsufficientSpace"/>
+        </Element>
+        <Element>
+            <Key ID="0xF14D9153" Type="int" NonCRC32="True"/>
+            <Value Name="FilterShape"/>
         </Element>
         <Element>
             <Key ID="0xF14E3A14" Type="float"/>

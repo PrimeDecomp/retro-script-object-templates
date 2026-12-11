@@ -4,16 +4,16 @@
         <Name>ColorMP1</Name>
         <SubProperties>
             <Element Type="Float" ID="0x110889d1">
-                <DefaultValue>0.0</DefaultValue>
+                <DefaultValue>1.0</DefaultValue>
             </Element>
             <Element Type="Float" ID="0x8a7aff22">
-                <DefaultValue>0.0</DefaultValue>
+                <DefaultValue>1.0</DefaultValue>
             </Element>
             <Element Type="Float" ID="0x2a5349e9">
-                <DefaultValue>0.0</DefaultValue>
+                <DefaultValue>1.0</DefaultValue>
             </Element>
             <Element Type="Float" ID="0xe364c93a">
-                <DefaultValue>0.0</DefaultValue>
+                <DefaultValue>1.0</DefaultValue>
             </Element>
         </SubProperties>
     </PropertyArchetype>
