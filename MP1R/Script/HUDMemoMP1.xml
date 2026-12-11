@@ -3,8 +3,11 @@
     <Properties Type="Struct">
         <Name>HUDMemoMP1</Name>
         <SubProperties>
-            <Element Type="Int" ID="0xf429b4d0">
-                <DefaultValue>1077936128</DefaultValue>
+            <Element Type="Asset" ID="0xd786d118">
+                <CookPreference>OnlyIfModified</CookPreference>
+            </Element>
+            <Element Type="Float" ID="0xf429b4d0">
+                <DefaultValue>3.0</DefaultValue>
                 <CookPreference>OnlyIfModified</CookPreference>
             </Element>
             <Element Type="Choice" ID="0x1e1f3dfd">
@@ -15,16 +18,12 @@
                 <DefaultValue>0</DefaultValue>
                 <CookPreference>OnlyIfModified</CookPreference>
             </Element>
-            <Element Type="Asset" ID="0xd786d118">
+            <Element Type="Int" ID="0x56e17395">
+                <DefaultValue>0</DefaultValue>
                 <CookPreference>OnlyIfModified</CookPreference>
             </Element>
             <Element Type="Bool" ID="0xe73cc9cf">
                 <DefaultValue>true</DefaultValue>
-                <CookPreference>OnlyIfModified</CookPreference>
-            </Element>
-
-            <Element Type="Int" ID="0x56e17395">
-                <DefaultValue>0</DefaultValue>
                 <CookPreference>OnlyIfModified</CookPreference>
             </Element>
         </SubProperties>

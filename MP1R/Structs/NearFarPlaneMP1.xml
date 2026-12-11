@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PropertyTemplate ArchiveVer="4" Game="PrimeRemastered">
+    <PropertyArchetype Type="Struct">
+        <Name>NearFarPlaneMP1</Name>
+        <SubProperties>
+            <Element Type="Float" ID="0x3be56fc4">
+                <DefaultValue>0.0</DefaultValue>
+            </Element>
+            <Element Type="Float" ID="0x32d780ab">
+                <DefaultValue>0.0</DefaultValue>
+            </Element>
+        </SubProperties>
+    </PropertyArchetype>
+</PropertyTemplate>

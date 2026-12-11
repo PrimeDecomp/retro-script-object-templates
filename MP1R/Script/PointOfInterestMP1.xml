@@ -1,8 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <ScriptObject ArchiveVer="4" Game="PrimeRemastered">
-    <Properties Type="Struct" Incomplete="true">
+    <Properties Type="Struct">
         <Name>PointOfInterestMP1</Name>
         <SubProperties>
+            <Element Type="Struct" ID="0xa77953d8" Archetype="ScannableMP1"/>
+            <Element Type="Float" ID="0x7220c666">
+                <DefaultValue>0.0</DefaultValue>
+            </Element>
         </SubProperties>
     </Properties>
 </ScriptObject>

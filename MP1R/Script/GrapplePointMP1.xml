@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <ScriptObject ArchiveVer="4" Game="PrimeRemastered">
-    <Properties Type="Struct" Incomplete="true">
+    <Properties Type="Struct">
         <Name>GrapplePointMP1</Name>
         <SubProperties>
+            <Element Type="Struct" ID="0x44d4eeca" Archetype="GrappleInfoMP1"/>
         </SubProperties>
     </Properties>
 </ScriptObject>
