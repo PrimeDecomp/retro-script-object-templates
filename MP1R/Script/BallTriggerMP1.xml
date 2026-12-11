@@ -1,8 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <ScriptObject ArchiveVer="4" Game="PrimeRemastered">
-    <Properties Type="Struct" Incomplete="true">
+    <Properties Type="Struct">
         <Name>BallTriggerMP1</Name>
         <SubProperties>
+            <Element Type="Struct" ID="0xe120909e" Archetype="VectorMP1"/>
+            <Element Type="Float" ID="0x7626f9da">
+                <DefaultValue>20.0</DefaultValue>
+            </Element>
+            <Element Type="Float" ID="0x4a5844d3">
+                <DefaultValue>60.0</DefaultValue>
+            </Element>
+            <Element Type="Float" ID="0x704e3fe5">
+                <DefaultValue>20.0</DefaultValue>
+            </Element>
+            <Element Type="Bool" ID="0xf796974b">
+                <DefaultValue>false</DefaultValue>
+            </Element>
+            <Element Type="Bool" ID="0x7eac941f">
+                <DefaultValue>false</DefaultValue>
+            </Element>
         </SubProperties>
     </Properties>
 </ScriptObject>

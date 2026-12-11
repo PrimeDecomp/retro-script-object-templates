@@ -14,6 +14,7 @@
                 <Values>
                     <Element Name="Status Message" ID="0x0"/>
                     <Element Name="Message Box" ID="0x1"/>
+                    <Element Name="Extras Unlocked" ID="0x2"/>
                 </Values>
                 <DefaultValue>0</DefaultValue>
                 <CookPreference>OnlyIfModified</CookPreference>
