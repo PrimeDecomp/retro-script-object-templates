@@ -1,8 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <ScriptObject ArchiveVer="4" Game="PrimeRemastered">
-    <Properties Type="Struct" Incomplete="true">
+    <Properties Type="Struct">
         <Name>PlayerHintMP1</Name>
         <SubProperties>
+            <Element Type="Struct" ID="0x3d78ae04" Archetype="Flags7MP1"/>
+            <Element Type="Int" ID="0xe42819ab">
+                <DefaultValue>10</DefaultValue>
+            </Element>
         </SubProperties>
     </Properties>
 </ScriptObject>

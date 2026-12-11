@@ -2656,6 +2656,10 @@
             <Value Path="Structs/MapInfoMP1.xml"/>
         </Element>
         <Element>
+            <Key>Flags7MP1</Key>
+            <Value Path="Structs/Flags7MP1.xml"/>
+        </Element>
+        <Element>
             <Key>GrappleInfoMP1</Key>
             <Value Path="Structs/GrappleInfoMP1.xml"/>
         </Element>
