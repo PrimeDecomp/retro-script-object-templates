@@ -2656,6 +2656,14 @@
             <Value Path="Structs/MapInfoMP1.xml"/>
         </Element>
         <Element>
+            <Key>GrappleInfoMP1</Key>
+            <Value Path="Structs/GrappleInfoMP1.xml"/>
+        </Element>
+        <Element>
+            <Key>NearFarPlaneMP1</Key>
+            <Value Path="Structs/NearFarPlaneMP1.xml"/>
+        </Element>
+        <Element>
             <Key>ScannableMP1</Key>
             <Value Path="Structs/ScannableMP1.xml"/>
         </Element>
