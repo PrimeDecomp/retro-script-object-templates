@@ -1,8 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <ScriptObject ArchiveVer="4" Game="PrimeRemastered">
-    <Properties Type="Struct" Incomplete="true">
+    <Properties Type="Struct">
         <Name>SpiderBallAttractionSurfaceMP1</Name>
         <SubProperties>
+            <Element Type="Float" ID="0x7245413b">
+                <DefaultValue>0.8</DefaultValue>
+            </Element>
         </SubProperties>
     </Properties>
 </ScriptObject>

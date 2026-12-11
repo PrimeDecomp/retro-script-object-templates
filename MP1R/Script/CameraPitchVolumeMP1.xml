@@ -1,8 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <ScriptObject ArchiveVer="4" Game="PrimeRemastered">
-    <Properties Type="Struct" Incomplete="true">
+    <Properties Type="Struct">
         <Name>CameraPitchVolumeMP1</Name>
         <SubProperties>
+            <Element Type="Float" ID="0x028f5145">
+                <DefaultValue>0</DefaultValue>
+            </Element>
+            <Element Type="Float" ID="0x07004b5c">
+                <DefaultValue>0</DefaultValue>
+            </Element>
+            <Element Type="Float" ID="0x1d6bb905">
+                <DefaultValue>0</DefaultValue>
+            </Element>
         </SubProperties>
     </Properties>
 </ScriptObject>
