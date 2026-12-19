@@ -22463,7 +22463,7 @@
         </Element>
         <Element>
             <Key ID="0x7A3FE00D" Type="int"/>
-            <Value Name="Unknown"/>
+            <Value Name="DI_DamageSeverity"/>
         </Element>
         <Element>
             <Key ID="0x7A48C3B1" Type="float"/>
