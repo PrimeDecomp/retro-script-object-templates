@@ -16667,7 +16667,7 @@
         </Element>
         <Element>
             <Key ID="0x5A310C3B" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="PreHoverDecel"/>
         </Element>
         <Element>
             <Key ID="0x5A38A08D" Type="float"/>
