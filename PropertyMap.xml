@@ -16667,7 +16667,7 @@
         </Element>
         <Element>
             <Key ID="0x5A310C3B" Type="float"/>
-            <Value Name="Unknown"/>
+            <Value Name="PreHoverDecel"/>
         </Element>
         <Element>
             <Key ID="0x5A38A08D" Type="float"/>
@@ -22463,7 +22463,7 @@
         </Element>
         <Element>
             <Key ID="0x7A3FE00D" Type="int"/>
-            <Value Name="Unknown"/>
+            <Value Name="DI_DamageSeverity"/>
         </Element>
         <Element>
             <Key ID="0x7A48C3B1" Type="float"/>
